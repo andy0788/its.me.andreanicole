@@ -285,6 +285,24 @@
   }
   .earlier-links a:hover{border-color:var(--amber);color:var(--amber);background:var(--amber-soft)}
 
+  /* watch / science comm */
+  .watch-grid{display:grid;grid-template-columns:auto 1fr;gap:clamp(1.8rem,5vw,4rem);align-items:center}
+  .short{
+    width:min(300px,72vw);aspect-ratio:9/16;flex:none;
+    border:1px solid var(--ink-line);border-radius:10px;overflow:hidden;
+    background:#000;box-shadow:0 18px 50px rgba(0,0,0,.35);
+  }
+  .short iframe{width:100%;height:100%;border:0;display:block}
+  .watch-copy p{color:var(--bone-dim);font-weight:300;font-size:1.08rem;max-width:46ch;margin-bottom:1.3rem}
+  .watch-link{
+    font-family:'IBM Plex Mono',monospace;font-size:.8rem;letter-spacing:.05em;
+    text-decoration:none;color:var(--bone);
+    border:1px solid var(--ink-line);padding:.6rem 1rem;border-radius:2px;
+    display:inline-flex;transition:border-color .25s var(--ease),color .25s var(--ease),background .25s var(--ease);
+  }
+  .watch-link:hover{border-color:var(--amber);color:var(--amber);background:var(--amber-soft)}
+  @media(max-width:720px){.watch-grid{grid-template-columns:1fr;justify-items:start}}
+
   /* toolbox */
   .tool-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
   .tool-col h3{
@@ -372,6 +390,7 @@
     <nav class="topnav">
       <a href="#about">Profile</a>
       <a href="#research">Research</a>
+      <a href="#watch">Watch</a>
       <a href="#tools">Toolbox</a>
       <a href="#service">Writing</a>
       <a href="#contact">Contact</a>
@@ -395,7 +414,7 @@
     <p class="eyebrow">Quantitative Genetics · Iowa State University</p>
     <a class="badge" href="#contact"><span class="pulse"></span>Attending WCGALP 2026 — let's connect</a>
     <h1>The genetics of <em>living together</em>.</h1>
-    <p class="standfirst">I'm <b>Andrea Núñez Andrade</b>, a PhD candidate in animal breeding &amp; genetics studying <b>social genetic effects</b> — how one animal's genes ripple outward to shape the growth, behavior, and welfare of the group around it.</p>
+    <p class="standfirst">I'm <b>Andrea Núñez Andrade</b>, a PhD candidate in animal breeding &amp; genetics studying <b>social genetic effects</b> — how one animal's genes ripple outward to shape the feeding time, competition for feeder space, and maternal traits of the group around it.</p>
     <div class="hero-links">
       <a href="#research"><span class="dot"></span>Research</a>
       <a href="https://github.com/andy0788" target="_blank" rel="noopener"><span class="dot"></span>GitHub</a>
@@ -419,11 +438,11 @@
 
   <!-- ABOUT -->
   <section class="block reveal" id="about">
-    <div class="sec-head"><p class="eyebrow">Profile</p><h2>From national traceability systems to the genetics of behavior.</h2></div>
+    <div class="sec-head"><p class="eyebrow">Profile</p><h2>From national traceability systems to social genetic effects.</h2></div>
     <div class="about-grid">
       <div class="about-body">
         <p>I build statistical models that separate an animal's <b>direct</b> genetic effect from its <b>social</b> one — the part of its neighbors' performance that traces back to its own genes.</p>
-        <p>My dissertation applies this idea across commercial swine populations: feeding behavior captured by automatic feeders, maternal traits in group-housed gestating sows, and a genomic search for the regions that drive both, in collaboration with <b>PIC</b> and <b>Topigs Norsvin</b>.</p>
+        <p>My dissertation applies this idea across commercial swine populations: feeding time and competition for feeder space captured by automatic feeders, maternal traits in group-housed gestating sows, and a genomic search for the regions that drive both, in collaboration with <b>PIC</b> and <b>Topigs Norsvin</b>.</p>
         <p>I grew up in Tegucigalpa, Honduras, and trained as an agronomist at <b>Zamorano University</b>, where "Learn by Doing" is the whole philosophy. After three years directing Honduras's <b>National Livestock Traceability System</b> at SENASA, I came to the University of Florida — first to learn English, then to earn a master's in animal genetics with Dr. Raluca Mateescu.</p>
         <p>Along the way I've mentored international students through the Zamorano alumni network, and kept close to writing — a habit from a childhood full of books and notebooks that now lives on a small Substack.</p>
       </div>
@@ -454,7 +473,7 @@
       <div class="proj-no">01</div>
       <div>
         <h3>Follower effects on feeder occupation in finishing pigs</h3>
-        <p>Using high-frequency automatic feeder data, I model how the pig that feeds just before you — the one you "follow" — leaves a genetic fingerprint on your own feeder-visit duration, quantifying social genetic effects in everyday feeding behavior.</p>
+        <p>Using high-frequency automatic feeder data, I model how the pig that feeds just before you — the one you "follow" — leaves a genetic fingerprint on your own feeder-visit duration, quantifying social genetic effects on feeding time and competition for feeder space.</p>
       </div>
     </article>
 
@@ -480,6 +499,20 @@
       <p>Before swine, I worked on beef-cattle thermotolerance with Dr. Raluca Mateescu — mapping how breed composition and genetics shape the skin and epidermis properties that help cattle withstand heat stress. The work became my first-author paper in the <em>Journal of Animal Science</em> (2022).</p>
       <div class="earlier-links">
         <a href="https://ufdc.ufl.edu/UFE0060036/00001/pdf" target="_blank" rel="noopener">Read the thesis →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WATCH -->
+  <section class="block reveal" id="watch">
+    <div class="sec-head"><p class="eyebrow">Science communication</p><h2>The research, in about a minute.</h2></div>
+    <div class="watch-grid">
+      <div class="short">
+        <iframe src="https://www.youtube.com/embed/i5Nq-O_YEew" title="Andrea Núñez Andrade — social genetic effects, science short" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+      </div>
+      <div class="watch-copy">
+        <p>A short take on my research — social genetic effects, explained for anyone, not just quantitative geneticists. Explaining the work plainly is part of how I think it should be done.</p>
+        <a class="watch-link" href="https://www.youtube.com/shorts/i5Nq-O_YEew" target="_blank" rel="noopener">Watch on YouTube →</a>
       </div>
     </div>
   </section>
