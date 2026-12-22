@@ -3,8 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Andrea Núñez Andrade — Quantitative Genetics</title>
-<meta name="description" content="Andrea Núñez Andrade — PhD candidate in Animal Breeding & Genetics at Iowa State University, studying social genetic effects in livestock.">
+<title>Andrea Núñez Andrade | Quantitative Geneticist</title>
+<meta name="description" content="Andrea Núñez Andrade, quantitative geneticist in animal breeding. I study social genetic effects in livestock and I am open to postdoc and industry roles.">
+<link rel="canonical" href="https://andy0788.github.io/its.me.andreanicole/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Andrea Núñez Andrade | Quantitative Geneticist">
+<meta property="og:description" content="Andrea Núñez Andrade, quantitative geneticist in animal breeding. I study social genetic effects in livestock and I am open to postdoc and industry roles.">
+<meta property="og:url" content="https://andy0788.github.io/its.me.andreanicole/">
+<meta property="og:image" content="https://andy0788.github.io/its.me.andreanicole/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f1a15'/%3E%3Ccircle cx='16' cy='17' r='7' fill='%23e2a63f'/%3E%3Cpath d='M0 20h32v5a7 7 0 0 1-7 7H7a7 7 0 0 1-7-7z' fill='%2326382f'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Andrea Núñez Andrade", "url": "https://andy0788.github.io/its.me.andreanicole/", "jobTitle": "Quantitative geneticist", "alumniOf": ["University of Florida", "UNITEC Honduras", "Zamorano University"], "affiliation": "Iowa State University", "sameAs": ["https://github.com/andy0788", "https://www.linkedin.com/in/anunezandrade", "https://orcid.org/0009-0000-5536-6665", "https://substack.com/@itsmeandreanicole"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -60,7 +69,7 @@
   .topbar.scrolled{border-bottom-color:var(--ink-line)}
   .topbar-inner{
     display:flex;align-items:center;justify-content:space-between;
-    padding:.9rem 0;
+    padding-block:.9rem;
   }
   .brand{
     font-family:'IBM Plex Mono',monospace;
@@ -76,7 +85,7 @@
     transition:color .25s var(--ease);
   }
   .topnav a:hover{color:var(--amber)}
-  @media(max-width:640px){.topnav{display:none}}
+  
   .topbar-right{display:flex;align-items:center;gap:1.3rem}
   .langswitch{display:flex;gap:.12rem;border:1px solid var(--ink-line);border-radius:20px;padding:.14rem}
   .langbtn{font-family:'IBM Plex Mono',monospace;font-size:.66rem;letter-spacing:.06em;color:var(--bone-dim);background:none;border:0;cursor:pointer;padding:.26rem .52rem;border-radius:16px;transition:color .2s var(--ease),background .2s var(--ease)}
@@ -93,6 +102,7 @@
       radial-gradient(120% 100% at 70% 28%,#1b2c24 0%,rgba(15,26,21,0) 58%),
       linear-gradient(120deg,#0c1511 0%,#15241d 55%,#0e1a15 100%);
   }
+  .scene{background-image:linear-gradient(rgba(12,20,16,.35),rgba(12,20,16,.35)),url(hero-poster.jpg);background-size:cover;background-position:center 40%}
   .video-layer video{width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.1s ease}
   .video-layer video.on{opacity:1}
   .hero-scrim{
@@ -124,7 +134,7 @@
   .scenes i.on{background:var(--amber)}
   .hero-stage.playing .grain{opacity:.02}
   .hero-stage.playing .letterbox{opacity:0}
-  .hero-inner{position:relative;z-index:3;padding:5rem 0}
+  .hero-inner{position:relative;z-index:3;width:100%;padding-block:5rem}
   .hero .eyebrow{margin-bottom:1.1rem}
   .badge{
     display:inline-flex;align-items:center;gap:.55rem;
@@ -205,7 +215,7 @@
   }
 
   /* ---------- generic section ---------- */
-  section.block{padding:clamp(4rem,9vw,7rem) 0}
+  section.block{padding:clamp(3.2rem,7vw,5.2rem) 0}
   .sec-head{margin-bottom:2.8rem}
   .sec-head h2{
     font-family:'Fraunces',serif;font-weight:360;
@@ -328,7 +338,7 @@
 
   /* service / writing */
   .svc{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
-  .svc a,.svc div{
+  .svc>a,.svc>div{
     text-decoration:none;color:inherit;
     background:var(--ink-raise);border:1px solid var(--ink-line);
     border-radius:3px;padding:1.5rem;display:block;
@@ -339,7 +349,7 @@
     font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.14em;
     text-transform:uppercase;color:var(--sage);margin-bottom:.7rem;
   }
-  .svc h4{font-family:'Fraunces',serif;font-weight:400;font-size:1.15rem;margin-bottom:.35rem}
+  .svc .h4{font-family:'Fraunces',serif;font-weight:400;font-size:1.15rem;margin-bottom:.35rem}
   .svc p{color:var(--bone-dim);font-weight:300;font-size:.92rem}
   .svc a .arrow{color:var(--amber);font-family:'IBM Plex Mono',monospace;margin-top:.8rem;display:inline-block;font-size:.85rem}
   @media(max-width:640px){.svc{grid-template-columns:1fr}}
@@ -375,14 +385,14 @@
   }
 
   /* reveal on scroll */
-  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
-  .reveal.in{opacity:1;transform:none}
+  .js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+  .js .reveal.in{opacity:1;transform:none}
 
   :focus-visible{outline:2px solid var(--amber);outline-offset:3px}
 
   @media(prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
-    .reveal{opacity:1;transform:none;transition:none}
+    .js .reveal{opacity:1;transform:none;transition:none}
     .badge .pulse{animation:none}
     .grain{animation:none}
   }
@@ -414,21 +424,21 @@
   .tool-col h3{font-size:.86rem}
   .tags span{font-size:1.02rem}
   .svc .k{font-size:.82rem}
-  .svc h4{font-size:1.42rem}
+  .svc .h4{font-size:1.42rem}
   .svc p{font-size:1.12rem}
   .contact p{font-size:1.22rem}
   .contact-links a{font-size:.95rem}
   .foot-inner{font-size:.82rem}
 
   .about-body p, .proj p, .earlier p, .watch-copy p{
-    text-align:justify; -webkit-hyphens:auto; hyphens:auto;
+    text-align:left;
   }
 
   /* ---------- LIGHT THEME (toggled) ---------- */
   html[data-theme="light"]{
     --ink:#f4efe4; --ink-raise:#fffdf7; --ink-line:#e3dbca;
     --bone:#233029; --bone-dim:#4f584f; --sage:#4a6d59;
-    --amber:#b97d1e; --amber-soft:rgba(201,132,31,.14);
+    --amber:#925c0d; --amber-soft:rgba(201,132,31,.14);
   }
   /* the hero sits over video, so it stays dark in both themes */
   html[data-theme="light"] .topbar{background:rgba(18,28,22,.92)}
@@ -472,9 +482,86 @@
   html[data-theme="light"] .themebtn .moon{display:none}
 
   /* smooth theme transition */
-  body, .card, .svc a, .svc div, .earlier, .short{transition:background-color .35s var(--ease), color .35s var(--ease), border-color .35s var(--ease)}
+  body, .card, .svc>a, .svc>div, .earlier, .short{transition:background-color .35s var(--ease), color .35s var(--ease), border-color .35s var(--ease)}
+
+  /* ---------- 2026 refresh ---------- */
+  section[id],article[id]{scroll-margin-top:72px}
+  .skip{position:absolute;left:-9999px;top:0;z-index:99;background:#e2a63f;color:#0f1a15;padding:.7rem 1rem}
+  .skip:focus{left:0}
+  .topnav{gap:1.25rem}
+  .topnav a{white-space:nowrap;font-size:.76rem;letter-spacing:.05em}
+  @media(max-width:1180px){
+    .topbar-inner{flex-wrap:wrap;row-gap:.35rem;padding-block:.65rem .4rem}
+    .topbar-right{display:contents}
+    .langswitch{margin-left:auto;margin-right:.7rem}
+    .topnav{order:9;width:100%;overflow-x:auto;scrollbar-width:none;gap:1.4rem}
+    .topnav::-webkit-scrollbar{display:none}
+    .topnav a{padding:.45rem 0}
+    section[id]{scroll-margin-top:104px}
+  }
+  @media(max-width:420px){.brand{font-size:.74rem;letter-spacing:.04em}.brand span{display:none}}
+  .hero .eyebrow{letter-spacing:.14em}
+
+  .earlier p.eyebrow,.contact p.eyebrow{color:var(--sage);font-size:.85rem;font-weight:500;letter-spacing:.14em;max-width:none}
+  .hero .eyebrow{color:#a6c0a8}
+  .hero-links a,.badge{border-color:rgba(242,238,227,.34)}
+  .hero .standfirst{color:#d6dbcf;font-weight:400}
+  .edu .rowlist li>span:first-child{color:var(--bone);font-size:1.12rem;font-weight:400;margin:0}
+  .edu .rowlist li>span span{display:inline;font-size:inherit}
+  .hero-links a.cv,html[data-theme="light"] .hero-links a.cv{background:#e2a63f;border-color:#e2a63f;color:#14201a;font-weight:500}
+  .hero-links a.cv:hover,html[data-theme="light"] .hero-links a.cv:hover{background:#f2eee3;border-color:#f2eee3;color:#14201a}
+  .path-grid{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(2rem,6vw,5rem);align-items:start}
+  .path-photo{position:sticky;top:96px;border-radius:6px;overflow:hidden;aspect-ratio:4/5;max-width:420px}
+  .path-photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .path{list-style:none;position:relative}
+  .path li{position:relative;padding:0 0 2rem 2.1rem}
+  .path li::before{content:"";position:absolute;left:0;top:.62rem;width:13px;height:13px;border-radius:50%;background:var(--amber)}
+  .path li::after{content:"";position:absolute;left:6px;top:1.75rem;bottom:-.35rem;width:1px;background:var(--sage);opacity:.6}
+  .path li:last-child{padding-bottom:0}
+  .path li:last-child::after{display:none}
+  .path li:last-child::before{background:none;border:2px dashed var(--amber)}
+  .path h3{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(1.35rem,2.4vw,1.7rem);line-height:1.25}
+  .path small{font-family:'IBM Plex Mono',monospace;font-size:.85rem;color:var(--sage);margin-left:.7rem;white-space:nowrap}
+  .edu .card h3:not(:first-child){margin-top:1.6rem}
+  .path p{color:var(--bone-dim);font-size:1.1rem;max-width:48ch;margin-top:.2rem}
+  .path a{color:var(--amber);text-underline-offset:4px}
+  .path-note{color:var(--bone-dim);font-size:1.1rem;max-width:52ch;margin-top:2rem;padding-top:1.4rem;border-top:1px solid var(--ink-line)}
+  .edu{display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(1.5rem,5vw,4rem);margin-top:3.5rem}
+  .edu .card h3{margin-top:0}
+  @media(max-width:820px){.path-grid,.edu{grid-template-columns:minmax(0,1fr)}.path-photo{position:static;width:150px}.path-photo img{object-position:center 50%}}
+
+  .skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(2rem,5vw,4rem);margin-bottom:3.2rem}
+  .skills div{padding:1.5rem 0;border-top:1px solid var(--ink-line)}
+  .skills h3{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(1.3rem,2.4vw,1.65rem);line-height:1.25;margin-bottom:.4rem}
+  .skills p{color:var(--bone-dim);font-size:1.1rem;max-width:46ch}
+  @media(max-width:760px){.skills{grid-template-columns:minmax(0,1fr)}}
+
+  .pubs h3{font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:.9rem;color:var(--sage);margin:2.2rem 0 .4rem}
+  .pubs ul{list-style:none}
+  .pubs li{display:grid;grid-template-columns:4rem 1fr;gap:1rem;padding:1.2rem 0;border-top:1px solid var(--ink-line)}
+  .pubs .y{font-family:'IBM Plex Mono',monospace;font-size:.9rem;color:var(--amber);padding-top:.25rem}
+  .pubs a{font-size:1.15rem;line-height:1.45;text-decoration-color:var(--sage);text-underline-offset:4px;text-decoration-thickness:1px}
+  .pubs a:hover{color:var(--amber)}
+  .pubs p{color:var(--bone-dim);font-size:.98rem;margin-top:.35rem}
+  .pubs p b{color:var(--bone);font-weight:600}
+  @media(max-width:560px){.pubs li{grid-template-columns:1fr;gap:.1rem}}
+
+  .work{position:fixed;right:clamp(.9rem,2.5vw,1.8rem);bottom:clamp(.9rem,2.5vw,1.8rem);z-index:50;
+    display:flex;align-items:flex-start;background:#e2a63f;color:#14201a;border-radius:10px;
+    box-shadow:0 10px 30px rgba(0,0,0,.35);transition:opacity .3s var(--ease),transform .3s var(--ease),visibility .3s}
+  .work a{display:block;text-decoration:none;color:inherit;padding:.85rem .3rem .9rem 1.1rem}
+  .work b{display:block;font-family:'Fraunces',serif;font-weight:500;font-size:1.2rem;line-height:1.2}
+  .work span{display:block;font-size:.92rem;line-height:1.4;max-width:23ch}
+  .work u{display:inline-block;font-weight:600;font-size:.92rem;margin-top:.3rem;text-underline-offset:3px}
+  .work button{background:none;border:0;color:inherit;font-size:1.25rem;line-height:1;width:40px;height:40px;cursor:pointer}
+  .work.away{opacity:0;transform:translateY(12px);visibility:hidden}
+  .work[hidden]{display:none}
+  .work :focus-visible{outline-color:#14201a;outline-offset:-3px}
+  @media(max-width:640px){.work a{padding:.6rem 0 .6rem 1rem}.work b{font-size:1.02rem}.work span,.work u{display:none}.work{align-items:center;border-radius:30px}}
+  @media(prefers-reduced-motion:reduce){.work{transition:none}}
 </style>
 <script>
+document.documentElement.classList.add('js');
 (function(){
   try{
     var t = localStorage.getItem('site-theme');
@@ -486,15 +573,17 @@
 </head>
 <body>
 
+<a class="skip" href="#about">Skip to content</a>
 <header class="topbar" id="topbar">
   <div class="wrap topbar-inner">
     <a class="brand" href="#top">anunezandrade<span> · ISU</span></a>
     <div class="topbar-right">
-      <nav class="topnav">
-      <a href="#about" data-i18n="nav.profile">Profile</a>
+      <nav class="topnav" aria-label="Sections">
+      <a href="#about" data-i18n="nav.profile">About me</a>
+      <a href="#skills" data-i18n="nav.skills">What I bring</a>
       <a href="#research" data-i18n="nav.research">Research</a>
+      <a href="#publications" data-i18n="nav.pubs">Publications</a>
       <a href="#watch" data-i18n="nav.watch">Watch</a>
-      <a href="#tools" data-i18n="nav.toolbox">Toolbox</a>
       <a href="#service" data-i18n="nav.writing">Writing</a>
       <a href="#contact" data-i18n="nav.contact">Contact</a>
       </nav>
@@ -523,14 +612,14 @@
     <div class="letterbox lb-top"></div>
     <div class="letterbox lb-bottom"></div>
     <div class="scenes" id="sceneDots"></div>
-    <div class="slate"><b></b>Ames, IA — 2026</div>
   </div>
   <div class="wrap hero-inner">
     <p class="eyebrow" data-i18n="hero.eyebrow">Quantitative Genetics · Iowa State University</p>
-    <a class="badge" href="#contact" data-i18n="hero.badge"><span class="pulse"></span>Attending WCGALP 2026 — let's connect</a>
+    <a class="badge" href="#research" data-i18n="hero.badge"><span class="pulse"></span>PhD defended October 2026</a>
     <h1 data-i18n="hero.h1">The genetics of <em>living together</em>.</h1>
-    <p class="standfirst" data-i18n="hero.standfirst">I'm <b>Andrea Núñez Andrade</b>, a PhD candidate in animal breeding &amp; genetics studying <b>social genetic effects</b> — how one animal's genes ripple outward to shape the feeding time, competition for feeder space, and maternal traits of the group around it.</p>
+    <p class="standfirst" data-i18n="hero.standfirst">I'm <b>Andrea Núñez Andrade</b>, an agronomist engineer from Honduras and a quantitative geneticist. I study <b>social genetic effects</b>: how one animal's genes affect the traits of the animals it lives with.</p>
     <div class="hero-links">
+      <a class="cv" href="Andrea_Nunez_Andrade_CV.pdf" target="_blank" rel="noopener" data-i18n="cv">Download CV</a>
       <a href="#research" data-i18n="herolink.research"><span class="dot"></span>Research</a>
       <a href="https://github.com/andy0788" target="_blank" rel="noopener"><span class="dot"></span>GitHub</a>
       <a href="https://substack.com/@itsmeandreanicole" target="_blank" rel="noopener"><span class="dot"></span>Substack</a>
@@ -543,9 +632,9 @@
 <!-- FIGURES -->
 <div class="figs">
   <div class="wrap figs-inner">
-    <div class="fig"><div class="n" data-i18n="fig1n">Large-scale</div><div class="l" data-i18n="fig1l">Datasets, handled end to end</div></div>
-    <div class="fig"><div class="n" data-i18n="fig2n">Feeding</div><div class="l" data-i18n="fig2l">Automatic feeder data · repeated measures</div></div>
-    <div class="fig"><div class="n" data-i18n="fig3n">Reproduction</div><div class="l" data-i18n="fig3l">Sow performance data · repeated measures</div></div>
+    <div class="fig"><div class="n">114,263</div><div class="l" data-i18n="fig1l">Feeder records modeled in one study</div></div>
+    <div class="fig"><div class="n">3</div><div class="l" data-i18n="fig2l">Peer-reviewed papers, and 3 manuscripts ready to submit</div></div>
+    <div class="fig"><div class="n">~20</div><div class="l" data-i18n="fig3l">Technicians coordinated across 18 departments of Honduras</div></div>
   </div>
 </div>
 
@@ -553,88 +642,54 @@
 
   <!-- ABOUT -->
   <section class="block reveal" id="about">
-    <div class="sec-head"><p class="eyebrow" data-i18n="about.eyebrow">Profile</p><h2 data-i18n="about.h2">From national traceability systems to social genetic effects.</h2></div>
-    <div class="about-grid">
-      <div class="about-body">
-        <p data-i18n="about.p1">I build statistical models that separate an animal's <b>direct</b> genetic effect from its <b>social</b> one — the part of its neighbors' performance that traces back to its own genes.</p>
-        <p data-i18n="about.p2">My dissertation applies this idea across commercial swine populations: feeding time and competition for feeder space captured by automatic feeders, maternal traits in group-housed gestating sows, and a genomic search for the regions that drive both, in collaboration with <b>PIC</b> and <b>Topigs Norsvin</b>.</p>
-        <p data-i18n="about.p3">I grew up in Tegucigalpa, Honduras, and trained as an agronomist at <b>Zamorano University</b> under its "Learn by Doing" philosophy. After directing Honduras's <b>National Livestock Traceability System</b> at SENASA, I came to the University of Florida for a master's in animal genetics with Dr. Raluca Mateescu.</p>
-        <p data-i18n="about.p4">Along the way I've mentored international students through the Zamorano alumni network and kept a small Substack on science and writing.</p>
+    <div class="sec-head"><p class="eyebrow" data-i18n="about.eyebrow">About me</p><h2 data-i18n="about.h2">From Tegucigalpa to Ames.</h2></div>
+    <div class="path-grid">
+      <div class="path-photo"><img src="headshot.jpg" width="783" height="978" loading="lazy" alt="Andrea Núñez Andrade"></div>
+      <div>
+        <ol class="path">
+          <li><h3>Tegucigalpa, Honduras</h3><p data-i18n="path1">Where I grew up.</p></li>
+          <li><h3>Zamorano University<small>2015</small></h3><p data-i18n="path2">Trained as an agronomist engineer. The motto is "Learn by Doing."</p></li>
+          <li><h3>SENASA, Honduras<small>2016–2019</small></h3><p data-i18n="path3">Directed the National Livestock Traceability System, coordinating about 20 technicians across 18 departments.</p></li>
+          <li><h3>University of Florida<small>2019–2023</small></h3><p data-i18n="path4">M.S. with Dr. Raluca Mateescu, on heat tolerance in Angus-Brahman cattle.</p></li>
+          <li><h3>Iowa State University<small>2023–2026</small></h3><p data-i18n="path5">PhD with Dr. Juan Pedro Steibel, on social genetic effects in commercial pigs. Defended October 2026.</p></li>
+          <li><h3><a href="#contact" data-i18n="path6h">Next: your team?</a></h3><p data-i18n="path6">I am looking for a postdoc or industry role in animal genetics.</p></li>
+        </ol>
+        <p class="path-note" data-i18n="about.p4">Along the way I've mentored international students through the Zamorano alumni network, and I keep a small Substack on science and writing.</p>
       </div>
-      <div class="about-side">
-        <aside class="card">
+    </div>
+    <div class="edu">
+      <div class="card">
           <h3 data-i18n="edu.h">Education</h3>
         <ul class="rowlist">
-          <li><span data-i18n="degree1">PhD, Animal Breeding &amp; Genetics</span><span><a href="https://www.ans.iastate.edu/people/andrea-nunez" target="_blank" rel="noopener">Iowa State University</a><span data-i18n="edu1note"> · exp. 2026 · adv. J.P. Steibel</span></span></li>
+          <li><span data-i18n="degree1">PhD, Animal Breeding &amp; Genetics</span><span><a href="https://www.ans.iastate.edu/people/andrea-nunez" target="_blank" rel="noopener">Iowa State University</a><span data-i18n="edu1note"> · defended Oct 2026 · adv. J.P. Steibel</span></span></li>
           <li><span data-i18n="degree2">M.S., Animal Sciences</span><span><a href="https://animal.ifas.ufl.edu/" target="_blank" rel="noopener">University of Florida</a><span data-i18n="edu2note"> · adv. R. Mateescu</span></span></li>
           <li><span data-i18n="degree3">M.S., Project Management</span><span><a href="https://www.unitec.edu/estudios/postgrado/administracion-de-proyectos/" target="_blank" rel="noopener">UNITEC</a><span data-i18n="edu3note">, Honduras · planning and delivering research projects</span></span></li>
           <li><span data-i18n="degree4">B.S., Agronomy</span><span><a href="https://zamorano.edu/en/" target="_blank" rel="noopener">Zamorano University</a><span data-i18n="edu4note"> · Learn by Doing · Pan-American, 80+ yrs</span></span></li>
         </ul>
+      </div>
+      <div class="card">
         <h3 data-i18n="collab.h">Collaborators</h3>
         <ul class="rowlist">
-          <li>PIC<span data-i18n="collab1note">Genetic improvement — swine</span></li>
+          <li>PIC (Pig Improvement Company)<span data-i18n="collab1note">Pig genetic improvement</span></li>
           <li>Topigs Norsvin<span data-i18n="collab2note">Commercial breeding data</span></li>
         </ul>
-      </aside>
+        <h3 data-i18n="aw.h">Awards</h3>
+        <ul class="rowlist"><li data-i18n="aw1">First place, AGEAP USA poster competition, 2022</li><li data-i18n="aw2">NSIF conference travel grants, 2023 and 2024</li></ul>
+        <h3 data-i18n="lg.h">Languages</h3>
+        <ul class="rowlist"><li data-i18n="lg1">Spanish (native), English (fluent)</li></ul>
       </div>
     </div>
   </section>
 
-  <!-- RESEARCH -->
-  <section class="block reveal" id="research">
-    <div class="sec-head"><p class="eyebrow" data-i18n="research.eyebrow">Dissertation</p><h2 data-i18n="research.h2">Three ways of asking the same question.</h2></div>
-
-    <article class="proj">
-      <div class="proj-no">01</div>
-      <div>
-        <h3 data-i18n="proj1.h3">Follower effects on feeder occupation in finishing pigs</h3>
-        <p data-i18n="proj1.p">Using automatic feeder data, I model how the pig that feeds just before you — the one you "follow" — leaves a genetic fingerprint on your own feeding time and competition for feeder space.</p>
-      </div>
-    </article>
-
-    <article class="proj">
-      <div class="proj-no">02</div>
-      <div>
-        <h3 data-i18n="proj2.h3">Social genetic effects on maternal traits in group-housed gestating sows</h3>
-        <p data-i18n="proj2.p">Group housing reshapes gestation for sows. I estimate the direct and social genetic components of maternal traits, testing whether selection that ignores pen-mates leaves welfare and productivity on the table.</p>
-      </div>
-    </article>
-
-    <article class="proj">
-      <div class="proj-no">03</div>
-      <div>
-        <h3 data-i18n="proj3.h3">Single-step GWAS for direct and social genetic effects</h3>
-        <p data-i18n="proj3.p">A proposed single-step GWAS to map the genomic regions behind both the direct and social components at once. <span class="status">In progress.</span></p>
-      </div>
-    </article>
-
-    <div class="earlier">
-      <p class="eyebrow" data-i18n="earlier.eyebrow">Master's research · University of Florida</p>
-      <h3 data-i18n="earlier.h3">Breed composition &amp; GWAS for heat tolerance in Angus-Brahman cattle</h3>
-      <p data-i18n="earlier.p">Before swine, I worked on beef-cattle thermotolerance with Dr. Raluca Mateescu — mapping how breed composition and genetics shape the skin and epidermis properties that help cattle withstand heat stress.</p>
-      <div class="earlier-links">
-        <a href="https://ufdc.ufl.edu/UFE0060036/00001/pdf" target="_blank" rel="noopener" data-i18n="earlier.link">Read the thesis →</a>
-      </div>
+  <!-- SKILLS -->
+  <section class="block reveal" id="skills">
+    <div class="sec-head"><p class="eyebrow" data-i18n="skills.eyebrow">What I bring</p><h2 data-i18n="skills.h2">What I can do for a team.</h2></div>
+    <div class="skills">
+      <div><h3 data-i18n="sk1h">Build models and check them</h3><p data-i18n="sk1p">Mixed models, genomic prediction and GWAS in ASReml, R and BLUPF90, for pigs and beef cattle.</p></div>
+      <div><h3 data-i18n="sk2h">Work with large farm data</h3><p data-i18n="sk2p">Automatic feeder records, sow records and genotypes, from raw files to results.</p></div>
+      <div><h3 data-i18n="sk3h">Run a program</h3><p data-i18n="sk3p">I led a national traceability program with about 20 technicians, and I hold an M.S. in Project Management.</p></div>
+      <div><h3 data-i18n="sk4h">Explain it clearly</h3><p data-i18n="sk4p">Lead teaching assistant in animal genetics at Iowa State and teaching assistant at Florida. I also explain my research in a one-minute video.</p></div>
     </div>
-  </section>
-
-  <!-- WATCH -->
-  <section class="block reveal" id="watch">
-    <div class="sec-head"><p class="eyebrow" data-i18n="watch.eyebrow">Science communication</p><h2 data-i18n="watch.h2">The research, in about a minute.</h2></div>
-    <div class="watch-grid">
-      <div class="short">
-        <iframe src="https://www.youtube.com/embed/i5Nq-O_YEew" title="Andrea Núñez Andrade — social genetic effects, science short" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
-      </div>
-      <div class="watch-copy">
-        <p data-i18n="watch.p">A short take on my research — social genetic effects, explained for anyone, not just quantitative geneticists. Explaining the work plainly is part of how I think it should be done.</p>
-        <a class="watch-link" href="https://www.youtube.com/shorts/i5Nq-O_YEew" target="_blank" rel="noopener" data-i18n="watch.link">Watch on YouTube →</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- TOOLBOX -->
-  <section class="block reveal" id="tools">
-    <div class="sec-head"><p class="eyebrow" data-i18n="tools.eyebrow">Toolbox</p><h2 data-i18n="tools.h2">What the work is built with.</h2></div>
     <div class="tool-grid">
       <div class="tool-col">
         <h3 data-i18n="tools.methods">Models &amp; methods</h3>
@@ -662,30 +717,99 @@
     </div>
   </section>
 
+  <!-- RESEARCH -->
+  <section class="block reveal" id="research">
+    <div class="sec-head"><p class="eyebrow" data-i18n="research.eyebrow">Dissertation</p><h2 data-i18n="research.h2">Three ways of asking the same question.</h2></div>
+
+    <article class="proj">
+      <div class="proj-no">01</div>
+      <div>
+        <h3 data-i18n="proj1.h3">Social genetic effects on feeder visit duration in finishing pigs</h3>
+        <p data-i18n="proj1.p">When one pig leaves the feeder, another often enters soon after. I use automatic feeder records to estimate how much the genes of that next pig, the follower, explain how long the first pig's visit lasted.</p>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="proj-no">02</div>
+      <div>
+        <h3 data-i18n="proj2.h3">Social genetic effects on maternal traits in group-housed gestating sows</h3>
+        <p data-i18n="proj2.p">Group-housed gestating sows share a pen. I estimate how much of the variation in their maternal traits comes from each sow's own genes and how much from the genes of her groupmates.</p>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="proj-no">03</div>
+      <div>
+        <h3 data-i18n="proj3.h3">Genome-wide association analysis of direct and social genetic effects</h3>
+        <p data-i18n="proj3.p">The method is the main contribution: it tests whether the social association at a genetic marker remains after accounting for the direct effect at that same marker.</p>
+      </div>
+    </article>
+
+    <div class="earlier">
+      <p class="eyebrow" data-i18n="earlier.eyebrow">Master's research · University of Florida</p>
+      <h3 data-i18n="earlier.h3">Breed composition &amp; GWAS for heat tolerance in Angus-Brahman cattle</h3>
+      <p data-i18n="earlier.p">Before swine, I worked on beef-cattle thermotolerance with Dr. Raluca Mateescu, studying how breed composition and genetics shape the skin and epidermis properties that help cattle withstand heat stress.</p>
+      <div class="earlier-links">
+        <a href="https://ufdc.ufl.edu/UFE0060036/00001/pdf" target="_blank" rel="noopener" data-i18n="earlier.link">Read the thesis →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PUBLICATIONS -->
+  <section class="block reveal pubs" id="publications">
+    <div class="sec-head"><p class="eyebrow" data-i18n="pubs.eyebrow">Publications</p><h2 data-i18n="pubs.h2">Papers and abstracts.</h2></div>
+    <h3 data-i18n="pubs.j">Journal articles</h3>
+    <ul>
+      <li><span class="y">2024</span><div><a href="https://doi.org/10.1186/s40104-024-01025-4" target="_blank" rel="noopener" lang="en">Exploring the genetic control of sweat gland characteristics in beef cattle for enhanced heat tolerance</a><p>Hernandez, Zayas, Rodriguez, Sarlo Davila, Rafiq, <b>Nunez</b>, Titto, Mateescu. <i>Journal of Animal Science and Biotechnology</i>.</p></div></li>
+      <li><span class="y">2023</span><div><a href="https://doi.org/10.3389/fgene.2023.1107468" target="_blank" rel="noopener" lang="en">Impact of Brahman genetics on skin histology characteristics with implications for heat tolerance in cattle</a><p>Mateescu, Sarlo Davila, Hernandez, <b>Nunez Andrade</b>, Zayas, Rodriguez, Dikmen, Oltenacu. <i>Frontiers in Genetics</i>.</p></div></li>
+      <li><span class="y">2020</span><div><a href="https://doi.org/10.1111/age.12970" target="_blank" rel="noopener" lang="en">Genome-wide association study identifies variants associated with hair length in Brangus cattle</a><p>Sarlo Davila, Howell, <b>Nunez</b>, Orelien, Roe, Rodriguez, Dikmen, Mateescu. <i>Animal Genetics</i>.</p></div></li>
+    </ul>
+    <h3 data-i18n="pubs.a">Conference abstracts</h3>
+    <ul>
+      <li><span class="y">2024</span><div><a href="https://doi.org/10.1093/jas/skae234.022" target="_blank" rel="noopener" lang="en">Linear mixed models for dissecting social and direct genetic effects of automatic feeder visit sequences</a><p><b>Nunez</b>, Steibel, Chen, Holl. <i>Journal of Animal Science</i>.</p></div></li>
+      <li><span class="y">2022</span><div><a href="https://doi.org/10.1093/jas/skac247.015" target="_blank" rel="noopener" lang="en">Effect of breed composition and genome-wide association study on epidermis thickness in a multibreed Angus-Brahman population</a><p><b>Nunez Andrade</b>, Hernandez, Rodriguez, Sarlo Davila, Mateescu. <i>Journal of Animal Science</i>.</p></div></li>
+      <li><span class="y">2022</span><div><a href="https://doi.org/10.1093/jas/skac247.389" target="_blank" rel="noopener" lang="en">Genome-wide association study for sweat gland area in multi-breed Brahman-Angus population</a><p>Hernandez, <b>Nunez Andrade</b>, Rodriguez, Sarlo Davila, Mateescu, Zayas. <i>Journal of Animal Science</i>.</p></div></li>
+    </ul>
+  </section>
+
+  <!-- WATCH -->
+  <section class="block reveal" id="watch">
+    <div class="sec-head"><p class="eyebrow" data-i18n="watch.eyebrow">Science communication</p><h2 data-i18n="watch.h2">The research, in about a minute.</h2></div>
+    <div class="watch-grid">
+      <div class="short">
+        <iframe src="https://www.youtube.com/embed/i5Nq-O_YEew" title="Andrea Núñez Andrade: social genetic effects, science short" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+      </div>
+      <div class="watch-copy">
+        <p data-i18n="watch.p">A short take on my research, social genetic effects, explained for anyone, not just quantitative geneticists. Explaining the work plainly is part of how I think it should be done.</p>
+        <a class="watch-link" href="https://www.youtube.com/shorts/i5Nq-O_YEew" target="_blank" rel="noopener" data-i18n="watch.link">Watch on YouTube →</a>
+      </div>
+    </div>
+  </section>
+
   <!-- SERVICE / WRITING -->
   <section class="block reveal" id="service">
     <div class="sec-head"><p class="eyebrow" data-i18n="svc.eyebrow">Beyond the model</p><h2 data-i18n="svc.h2">Reviewing, presenting, writing.</h2></div>
     <div class="svc">
       <div>
         <div class="k" data-i18n="svc1.k">Peer review</div>
-        <h4>Genetics Selection Evolution</h4>
+        <h3 class="h4">Genetics Selection Evolution</h3>
         <p data-i18n="svc1.p">Reviewer for the journal, on topics from feed-intake rhythms to quantitative-genetic methodology.</p>
       </div>
       <div>
         <div class="k" data-i18n="svc2.k">Conferences</div>
-        <h4>NSIF · WCGALP 2026</h4>
-        <p data-i18n="svc2.p">Presenter at NSIF. Attending WCGALP 2026 — if you're there, let's connect.</p>
+        <h3 class="h4">NSIF · WCGALP 2026</h3>
+        <p data-i18n="svc2.p">Presenter at NSIF. At WCGALP 2026, I entered the "Communicate Your Science in Three Minutes" video competition.</p>
       </div>
       <a href="https://substack.com/@itsmeandreanicole" target="_blank" rel="noopener">
         <div class="k" data-i18n="svc3.k">Science writing</div>
-        <h4>It's Me, Andrea Nicole</h4>
+        <h3 class="h4">It's Me, Andrea Nicole</h3>
         <p data-i18n="svc3.p">A Substack where the notebook habit meets the research life.</p>
         <span class="arrow" data-i18n="svc3.arrow">Read →</span>
       </a>
       <a href="https://senasa.gob.hn/" target="_blank" rel="noopener">
         <div class="k" data-i18n="svc4.k">Background</div>
-        <h4>SENASA, Honduras</h4>
-        <p data-i18n="svc4.p">Former director of the National Livestock Traceability System — genetics grounded in real herd operations.</p>
+        <h3 class="h4">SENASA, Honduras</h3>
+        <p data-i18n="svc4.p">Former director of the National Livestock Traceability System: genetics grounded in real herd operations.</p>
         <span class="arrow" data-i18n="svc4.arrow">Visit →</span>
       </a>
     </div>
@@ -696,10 +820,12 @@
 <section class="contact reveal" id="contact">
   <div class="wrap">
     <p class="eyebrow" data-i18n="contact.eyebrow">Get in touch</p>
-    <h2 data-i18n="contact.h2">Open to collaboration, questions, and good data.</h2>
-    <p data-i18n="contact.p">Working on social effects, breeding-program design, or precision-livestock data? Let's talk.</p>
+    <h2 data-i18n="contact.h2">Hiring in animal genetics? Let's talk.</h2>
+    <p data-i18n="contact.p">I am looking for a postdoc or industry role. Questions and collaborations are welcome too.</p>
     <div class="contact-links">
-      <a class="primary" href="mailto:anunez@iastate.edu" data-i18n="contact.email">Email</a>
+      <a class="primary" href="Andrea_Nunez_Andrade_CV.pdf" target="_blank" rel="noopener" data-i18n="cv">Download CV</a>
+      <a class="primary" href="mailto:andreannunez@gmail.com">andreannunez@gmail.com</a>
+      <a class="primary" href="mailto:anunez@iastate.edu">anunez@iastate.edu</a>
       <a href="https://github.com/andy0788" target="_blank" rel="noopener">GitHub</a>
       <a href="https://www.linkedin.com/in/anunezandrade" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://orcid.org/0009-0000-5536-6665" target="_blank" rel="noopener">ORCID</a>
@@ -708,9 +834,14 @@
   </div>
 </section>
 
+<aside class="work" id="work" aria-label="Open to work">
+  <a href="#contact"><b data-i18n="work.t">Open to work</b><span data-i18n="work.p">Postdoc or industry, in animal genetics.</span><u data-i18n="work.a">Let's talk</u></a>
+  <button type="button" id="workClose" aria-label="Close">×</button>
+</aside>
+
 <footer>
   <div class="wrap foot-inner">
-    <span data-i18n="footer">Ames, Iowa · <b>Animal Breeding &amp; Genetics</b></span>
+    <span data-i18n="footer">Gainesville, Florida · <b>Animal Breeding &amp; Genetics</b></span>
   </div>
 </footer>
 
@@ -745,7 +876,7 @@
   const playSafe=v=>{ const p=v.play(); if(p&&p.catch) p.catch(()=>{}); };
   const load=(v,i)=>{ v.src=CLIPS[i]; v.load(); };
 
-  let a=mkVideo(), b=mkVideo(), cur=a, nxt=b, idx=0, armed=false;
+  let a=mkVideo(), b=multi?mkVideo():null, cur=a, nxt=b, idx=0, armed=false;
   load(cur,0); cur.classList.add('on');
   if(!multi) cur.loop=true;
   playSafe(cur);
@@ -781,7 +912,7 @@
   if(!('IntersectionObserver' in window)){ els.forEach(e=>e.classList.add('in')); return; }
   const io = new IntersectionObserver(es=>{
     es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-  },{threshold:.12});
+  },{threshold:0,rootMargin:'0px 0px -8% 0px'});
   els.forEach(e=>io.observe(e));
 })();
 
@@ -795,7 +926,7 @@
 <script>
 /* ---------- language switcher ---------- */
 (function(){
-  const T = {"es": {"nav.profile": "Perfil", "nav.research": "Investigación", "nav.watch": "Video", "nav.toolbox": "Herramientas", "nav.writing": "Escritura", "nav.contact": "Contacto", "hero.eyebrow": "Genética cuantitativa · Iowa State University", "hero.badge": "<span class=\"pulse\"></span>Asistiré al WCGALP 2026 — conectemos", "hero.h1": "La genética de <em>convivir</em>.", "hero.standfirst": "Soy <b>Andrea Núñez Andrade</b>, candidata a doctorado en mejora genética animal que estudia los <b>efectos genéticos sociales</b>: cómo los genes de un animal se proyectan hacia afuera y moldean el tiempo de alimentación, la competencia por el espacio en el comedero y los caracteres maternos del grupo que lo rodea.", "herolink.research": "<span class=\"dot\"></span>Investigación", "herolink.contact": "<span class=\"dot\"></span>Contacto", "fig1n": "Gran escala", "fig1l": "Datos gestionados de principio a fin", "fig2n": "Alimentación", "fig2l": "Datos de comederos automáticos · medidas repetidas", "fig3n": "Reproducción", "fig3l": "Datos productivos de cerdas · medidas repetidas", "about.eyebrow": "Perfil", "about.h2": "De los sistemas nacionales de trazabilidad a los efectos genéticos sociales.", "about.p1": "Construyo modelos estadísticos que separan el efecto genético <b>directo</b> de un animal de su efecto <b>social</b>: la parte del desempeño de sus vecinos que se debe a sus propios genes.", "about.p2": "Mi tesis aplica esta idea en poblaciones porcinas comerciales: tiempo de alimentación y competencia por el espacio en el comedero registrados por comederos automáticos, caracteres maternos en cerdas gestantes alojadas en grupo, y una búsqueda genómica de las regiones que impulsan ambos, en colaboración con <b>PIC</b> y <b>Topigs Norsvin</b>.", "about.p3": "Crecí en Tegucigalpa, Honduras, y me formé como agrónoma en la <b>Universidad Zamorano</b> bajo su filosofía «Aprender Haciendo». Tras dirigir el <b>Sistema Nacional de Trazabilidad Pecuaria</b> de Honduras en SENASA, llegué a la Universidad de Florida para una maestría en genética animal con la Dra. Raluca Mateescu.", "about.p4": "En el camino he acompañado a estudiantes internacionales a través de la red de exalumnos de Zamorano y mantengo un pequeño Substack sobre ciencia y escritura.", "edu.h": "Formación", "collab.h": "Colaboradores", "degree1": "Doctorado, Mejora Genética Animal", "degree2": "Maestría, Ciencias Animales", "degree3": "Maestría, Gestión de Proyectos", "degree4": "Ing., Agronomía", "edu1note": " · prev. 2026 · dir. J.P. Steibel", "edu2note": " · dir. R. Mateescu", "edu3note": ", Honduras · planificación y ejecución de proyectos de investigación", "edu4note": " · Aprender Haciendo · Panamericana, +80 años", "collab1note": "Mejora genética — porcino", "collab2note": "Datos de mejora comercial", "research.eyebrow": "Tesis doctoral", "research.h2": "Tres formas de hacer la misma pregunta.", "proj1.h3": "Efectos del animal seguidor sobre la ocupación del comedero en cerdos de engorde", "proj1.p": "Con datos de comederos automáticos, modelo cómo el cerdo que come justo antes que tú —al que «sigues»— deja una huella genética en tu propio tiempo de alimentación y en la competencia por el espacio en el comedero.", "proj2.h3": "Efectos genéticos sociales sobre los caracteres maternos en cerdas gestantes alojadas en grupo", "proj2.p": "El alojamiento en grupo transforma la gestación de las cerdas. Estimo los componentes genéticos directo y social de los caracteres maternos, para evaluar si una selección que ignora a las compañeras de corral deja bienestar y productividad sin aprovechar.", "proj3.h3": "GWAS de un solo paso para los efectos genéticos directos y sociales", "proj3.p": "Un GWAS de un solo paso propuesto para mapear a la vez las regiones genómicas detrás de los componentes directo y social. <span class=\"status\">En curso.</span>", "earlier.eyebrow": "Investigación de maestría · Universidad de Florida", "earlier.h3": "Composición racial y GWAS para la tolerancia al calor en bovinos Angus-Brahman", "earlier.p": "Antes de los cerdos, trabajé en la termotolerancia de bovinos de carne con la Dra. Raluca Mateescu, mapeando cómo la composición racial y la genética moldean las propiedades de la piel y la epidermis que ayudan al ganado a soportar el estrés por calor.", "earlier.link": "Leer la tesis →", "watch.eyebrow": "Divulgación científica", "watch.h2": "La investigación, en cerca de un minuto.", "watch.p": "Una mirada breve a mi investigación —los efectos genéticos sociales— explicada para cualquiera, no solo para especialistas en genética cuantitativa. Explicar el trabajo con claridad es parte de cómo creo que debe hacerse.", "watch.link": "Ver en YouTube →", "tools.eyebrow": "Herramientas", "tools.h2": "Con qué está hecho el trabajo.", "tools.methods": "Modelos y métodos", "tools.software": "Software", "tools.domains": "Áreas", "tag.sge": "Efectos genéticos sociales", "tag.mixed": "Modelos mixtos", "tag.varcomp": "Componentes de varianza", "tag.gencorr": "Correlaciones genéticas", "tag.lrt": "Pruebas de razón de verosimilitud", "tag.grm": "Construcción de GRM", "tag.swine": "Genética porcina", "tag.beef": "Genética de bovinos de carne", "tag.precision": "Datos de ganadería de precisión", "tag.welfare": "Bienestar animal", "tag.bpd": "Diseño de programas de mejora", "tag.trace": "Trazabilidad pecuaria", "svc.eyebrow": "Más allá del modelo", "svc.h2": "Revisar, presentar, escribir.", "svc1.k": "Revisión por pares", "svc1.p": "Revisora de la revista, en temas que van desde los ritmos de consumo de alimento hasta la metodología de la genética cuantitativa.", "svc2.k": "Congresos", "svc2.p": "Ponente en el NSIF. Asistiré al WCGALP 2026: si estás allí, conectemos.", "svc3.k": "Escritura científica", "svc3.p": "Un Substack donde el hábito del cuaderno se encuentra con la vida investigadora.", "svc3.arrow": "Leer →", "svc4.k": "Trayectoria", "svc4.p": "Exdirectora del Sistema Nacional de Trazabilidad Pecuaria: genética con los pies en las operaciones ganaderas reales.", "svc4.arrow": "Visitar →", "contact.eyebrow": "Contacto", "contact.h2": "Abierta a colaboraciones, preguntas y buenos datos.", "contact.p": "¿Trabajas en efectos sociales, diseño de programas de mejora o datos de ganadería de precisión? Hablemos.", "contact.email": "Correo", "footer": "Ames, Iowa · <b>Mejora Genética Animal</b>"}, "pt": {"nav.profile": "Perfil", "nav.research": "Pesquisa", "nav.watch": "Vídeo", "nav.toolbox": "Ferramentas", "nav.writing": "Escrita", "nav.contact": "Contato", "hero.eyebrow": "Genética quantitativa · Iowa State University", "hero.badge": "<span class=\"pulse\"></span>Estarei no WCGALP 2026 — vamos nos conectar", "hero.h1": "A genética de <em>conviver</em>.", "hero.standfirst": "Sou <b>Andrea Núñez Andrade</b>, doutoranda em melhoramento genético animal que estuda os <b>efeitos genéticos sociais</b>: como os genes de um animal se projetam e moldam o tempo de alimentação, a competição por espaço no comedouro e as características maternais do grupo ao seu redor.", "herolink.research": "<span class=\"dot\"></span>Pesquisa", "herolink.contact": "<span class=\"dot\"></span>Contato", "fig1n": "Grande escala", "fig1l": "Dados geridos de ponta a ponta", "fig2n": "Alimentação", "fig2l": "Dados de comedouros automáticos · medidas repetidas", "fig3n": "Reprodução", "fig3l": "Dados de desempenho de matrizes · medidas repetidas", "about.eyebrow": "Perfil", "about.h2": "Dos sistemas nacionais de rastreabilidade aos efeitos genéticos sociais.", "about.p1": "Construo modelos estatísticos que separam o efeito genético <b>direto</b> de um animal do seu efeito <b>social</b>: a parte do desempenho dos vizinhos que remonta aos seus próprios genes.", "about.p2": "Minha tese aplica essa ideia em populações suínas comerciais: tempo de alimentação e competição por espaço no comedouro registrados por comedouros automáticos, características maternais em matrizes gestantes alojadas em grupo, e uma busca genômica pelas regiões que impulsionam ambos, em colaboração com <b>PIC</b> e <b>Topigs Norsvin</b>.", "about.p3": "Cresci em Tegucigalpa, Honduras, e me formei agrônoma na <b>Universidade Zamorano</b> sob sua filosofia «Aprender Fazendo». Depois de dirigir o <b>Sistema Nacional de Rastreabilidade Pecuária</b> de Honduras no SENASA, vim para a Universidade da Flórida para um mestrado em genética animal com a Dra. Raluca Mateescu.", "about.p4": "Ao longo do caminho, orientei estudantes internacionais pela rede de ex-alunos da Zamorano e mantenho um pequeno Substack sobre ciência e escrita.", "edu.h": "Formação", "collab.h": "Colaboradores", "degree1": "Doutorado, Melhoramento Genético Animal", "degree2": "Mestrado, Ciências Animais", "degree3": "Mestrado, Gestão de Projetos", "degree4": "Eng., Agronomia", "edu1note": " · prev. 2026 · orient. J.P. Steibel", "edu2note": " · orient. R. Mateescu", "edu3note": ", Honduras · planejamento e execução de projetos de pesquisa", "edu4note": " · Aprender Fazendo · Pan-americana, +80 anos", "collab1note": "Melhoramento genético — suínos", "collab2note": "Dados de melhoramento comercial", "research.eyebrow": "Tese de doutorado", "research.h2": "Três formas de fazer a mesma pergunta.", "proj1.h3": "Efeitos do animal seguidor sobre a ocupação do comedouro em suínos de terminação", "proj1.p": "Com dados de comedouros automáticos, modelo como o suíno que se alimenta logo antes de você — aquele que você «segue» — deixa uma impressão genética no seu próprio tempo de alimentação e na competição por espaço no comedouro.", "proj2.h3": "Efeitos genéticos sociais sobre características maternais em matrizes gestantes alojadas em grupo", "proj2.p": "O alojamento em grupo transforma a gestação das matrizes. Estimo os componentes genéticos direto e social das características maternais, avaliando se uma seleção que ignora as companheiras de baia deixa bem-estar e produtividade sem aproveitar.", "proj3.h3": "GWAS de passo único para efeitos genéticos diretos e sociais", "proj3.p": "Um GWAS de passo único proposto para mapear ao mesmo tempo as regiões genômicas por trás dos componentes direto e social. <span class=\"status\">Em andamento.</span>", "earlier.eyebrow": "Pesquisa de mestrado · Universidade da Flórida", "earlier.h3": "Composição racial e GWAS para tolerância ao calor em bovinos Angus-Brahman", "earlier.p": "Antes dos suínos, trabalhei com termotolerância de bovinos de corte com a Dra. Raluca Mateescu, mapeando como a composição racial e a genética moldam as propriedades da pele e da epiderme que ajudam o gado a suportar o estresse por calor.", "earlier.link": "Ler a tese →", "watch.eyebrow": "Divulgação científica", "watch.h2": "A pesquisa, em cerca de um minuto.", "watch.p": "Um panorama breve da minha pesquisa — os efeitos genéticos sociais — explicado para qualquer pessoa, não apenas para especialistas em genética quantitativa. Explicar o trabalho com clareza faz parte de como acredito que deva ser feito.", "watch.link": "Assistir no YouTube →", "tools.eyebrow": "Ferramentas", "tools.h2": "Com o que o trabalho é feito.", "tools.methods": "Modelos e métodos", "tools.software": "Software", "tools.domains": "Áreas", "tag.sge": "Efeitos genéticos sociais", "tag.mixed": "Modelos mistos", "tag.varcomp": "Componentes de variância", "tag.gencorr": "Correlações genéticas", "tag.lrt": "Testes de razão de verossimilhança", "tag.grm": "Construção de GRM", "tag.swine": "Genética suína", "tag.beef": "Genética de bovinos de corte", "tag.precision": "Dados de pecuária de precisão", "tag.welfare": "Bem-estar animal", "tag.bpd": "Desenho de programas de melhoramento", "tag.trace": "Rastreabilidade pecuária", "svc.eyebrow": "Além do modelo", "svc.h2": "Revisar, apresentar, escrever.", "svc1.k": "Revisão por pares", "svc1.p": "Revisora da revista, em temas que vão dos ritmos de consumo de ração à metodologia da genética quantitativa.", "svc2.k": "Congressos", "svc2.p": "Palestrante no NSIF. Estarei no WCGALP 2026: se você estiver lá, vamos nos conectar.", "svc3.k": "Escrita científica", "svc3.p": "Um Substack onde o hábito do caderno encontra a vida de pesquisa.", "svc3.arrow": "Ler →", "svc4.k": "Trajetória", "svc4.p": "Ex-diretora do Sistema Nacional de Rastreabilidade Pecuária: genética com os pés nas operações reais de rebanho.", "svc4.arrow": "Visitar →", "contact.eyebrow": "Contato", "contact.h2": "Aberta a colaborações, perguntas e bons dados.", "contact.p": "Trabalha com efeitos sociais, desenho de programas de melhoramento ou dados de pecuária de precisão? Vamos conversar.", "contact.email": "E-mail", "footer": "Ames, Iowa · <b>Melhoramento Genético Animal</b>"}, "fr": {"nav.profile": "Profil", "nav.research": "Recherche", "nav.watch": "Vidéo", "nav.toolbox": "Outils", "nav.writing": "Écriture", "nav.contact": "Contact", "hero.eyebrow": "Génétique quantitative · Iowa State University", "hero.badge": "<span class=\"pulse\"></span>Je serai au WCGALP 2026 — connectons-nous", "hero.h1": "La génétique de <em>vivre ensemble</em>.", "hero.standfirst": "Je suis <b>Andrea Núñez Andrade</b>, doctorante en génétique et amélioration animale, et j’étudie les <b>effets génétiques sociaux</b> : comment les gènes d’un animal se propagent et façonnent le temps d’alimentation, la compétition pour l’accès au nourrisseur et les caractères maternels du groupe qui l’entoure.", "herolink.research": "<span class=\"dot\"></span>Recherche", "herolink.contact": "<span class=\"dot\"></span>Contact", "fig1n": "Grande échelle", "fig1l": "Données gérées de bout en bout", "fig2n": "Alimentation", "fig2l": "Données de nourrisseurs automatiques · mesures répétées", "fig3n": "Reproduction", "fig3l": "Données de performance des truies · mesures répétées", "about.eyebrow": "Profil", "about.h2": "Des systèmes nationaux de traçabilité aux effets génétiques sociaux.", "about.p1": "Je construis des modèles statistiques qui séparent l’effet génétique <b>direct</b> d’un animal de son effet <b>social</b> : la part de la performance de ses voisins qui remonte à ses propres gènes.", "about.p2": "Ma thèse applique cette idée à des populations porcines commerciales : temps d’alimentation et compétition pour l’accès au nourrisseur enregistrés par des nourrisseurs automatiques, caractères maternels chez les truies gestantes logées en groupe, et une recherche génomique des régions qui déterminent les deux, en collaboration avec <b>PIC</b> et <b>Topigs Norsvin</b>.", "about.p3": "J’ai grandi à Tegucigalpa, au Honduras, et je me suis formée comme agronome à l’<b>Université Zamorano</b> selon sa philosophie « Apprendre en faisant ». Après avoir dirigé le <b>Système national de traçabilité de l’élevage</b> du Honduras au SENASA, je suis venue à l’Université de Floride pour un master en génétique animale avec la Dre Raluca Mateescu.", "about.p4": "En chemin, j’ai accompagné des étudiants internationaux via le réseau des anciens de Zamorano et je tiens un petit Substack sur la science et l’écriture.", "edu.h": "Formation", "collab.h": "Collaborateurs", "degree1": "Doctorat, Génétique et amélioration animale", "degree2": "Master, Sciences animales", "degree3": "Master, Gestion de projet", "degree4": "Ing., Agronomie", "edu1note": " · prév. 2026 · dir. J.P. Steibel", "edu2note": " · dir. R. Mateescu", "edu3note": ", Honduras · planification et conduite de projets de recherche", "edu4note": " · Apprendre en faisant · panaméricaine, +80 ans", "collab1note": "Amélioration génétique — porcin", "collab2note": "Données d’amélioration commerciale", "research.eyebrow": "Thèse de doctorat", "research.h2": "Trois façons de poser la même question.", "proj1.h3": "Effets de l’animal suiveur sur l’occupation du nourrisseur chez les porcs à l’engraissement", "proj1.p": "À partir des données de nourrisseurs automatiques, je modélise comment le porc qui mange juste avant vous — celui que vous « suivez » — laisse une empreinte génétique sur votre propre temps d’alimentation et sur la compétition pour l’accès au nourrisseur.", "proj2.h3": "Effets génétiques sociaux sur les caractères maternels chez les truies gestantes logées en groupe", "proj2.p": "Le logement en groupe transforme la gestation des truies. J’estime les composantes génétiques directe et sociale des caractères maternels, afin de déterminer si une sélection qui ignore les congénères de case laisse du bien-être et de la productivité inexploités.", "proj3.h3": "GWAS en une étape pour les effets génétiques directs et sociaux", "proj3.p": "Un GWAS en une étape proposé pour cartographier à la fois les régions génomiques à l’origine des composantes directe et sociale. <span class=\"status\">En cours.</span>", "earlier.eyebrow": "Recherche de master · Université de Floride", "earlier.h3": "Composition raciale et GWAS pour la tolérance à la chaleur chez les bovins Angus-Brahman", "earlier.p": "Avant les porcs, j’ai travaillé sur la thermotolérance des bovins à viande avec la Dre Raluca Mateescu, en cartographiant comment la composition raciale et la génétique façonnent les propriétés de la peau et de l’épiderme qui aident le bétail à supporter le stress thermique.", "earlier.link": "Lire la thèse →", "watch.eyebrow": "Communication scientifique", "watch.h2": "La recherche, en une minute environ.", "watch.p": "Un aperçu bref de mes recherches — les effets génétiques sociaux — expliqué pour tout le monde, pas seulement pour les spécialistes de génétique quantitative. Expliquer clairement le travail fait partie de la manière dont je pense qu’il faut le faire.", "watch.link": "Voir sur YouTube →", "tools.eyebrow": "Outils", "tools.h2": "Ce avec quoi le travail est construit.", "tools.methods": "Modèles et méthodes", "tools.software": "Logiciels", "tools.domains": "Domaines", "tag.sge": "Effets génétiques sociaux", "tag.mixed": "Modèles mixtes", "tag.varcomp": "Composantes de variance", "tag.gencorr": "Corrélations génétiques", "tag.lrt": "Tests du rapport de vraisemblance", "tag.grm": "Construction de la GRM", "tag.swine": "Génétique porcine", "tag.beef": "Génétique des bovins à viande", "tag.precision": "Données d’élevage de précision", "tag.welfare": "Bien-être animal", "tag.bpd": "Conception de programmes de sélection", "tag.trace": "Traçabilité de l’élevage", "svc.eyebrow": "Au-delà du modèle", "svc.h2": "Évaluer, présenter, écrire.", "svc1.k": "Évaluation par les pairs", "svc1.p": "Relectrice pour la revue, sur des sujets allant des rythmes de consommation alimentaire à la méthodologie de génétique quantitative.", "svc2.k": "Congrès", "svc2.p": "Intervenante au NSIF. Je serai au WCGALP 2026 : si vous y êtes, connectons-nous.", "svc3.k": "Écriture scientifique", "svc3.p": "Un Substack où l’habitude du carnet rencontre la vie de recherche.", "svc3.arrow": "Lire →", "svc4.k": "Parcours", "svc4.p": "Ancienne directrice du Système national de traçabilité de l’élevage : une génétique ancrée dans les opérations réelles des troupeaux.", "svc4.arrow": "Visiter →", "contact.eyebrow": "Contact", "contact.h2": "Ouverte aux collaborations, aux questions et aux bonnes données.", "contact.p": "Vous travaillez sur les effets sociaux, la conception de programmes de sélection ou les données d’élevage de précision ? Discutons.", "contact.email": "E-mail", "footer": "Ames, Iowa · <b>Génétique et amélioration animale</b>"}, "it": {"nav.profile": "Profilo", "nav.research": "Ricerca", "nav.watch": "Video", "nav.toolbox": "Strumenti", "nav.writing": "Scrittura", "nav.contact": "Contatti", "hero.eyebrow": "Genetica quantitativa · Iowa State University", "hero.badge": "<span class=\"pulse\"></span>Sarò al WCGALP 2026 — connettiamoci", "hero.h1": "La genetica del <em>vivere insieme</em>.", "hero.standfirst": "Sono <b>Andrea Núñez Andrade</b>, dottoranda in miglioramento genetico animale e studio gli <b>effetti genetici sociali</b>: come i geni di un animale si propagano e modellano il tempo di alimentazione, la competizione per lo spazio alla mangiatoia e i caratteri materni del gruppo che lo circonda.", "herolink.research": "<span class=\"dot\"></span>Ricerca", "herolink.contact": "<span class=\"dot\"></span>Contatti", "fig1n": "Grande scala", "fig1l": "Dati gestiti dall’inizio alla fine", "fig2n": "Alimentazione", "fig2l": "Dati da mangiatoie automatiche · misure ripetute", "fig3n": "Riproduzione", "fig3l": "Dati produttivi delle scrofe · misure ripetute", "about.eyebrow": "Profilo", "about.h2": "Dai sistemi nazionali di tracciabilità agli effetti genetici sociali.", "about.p1": "Costruisco modelli statistici che separano l’effetto genetico <b>diretto</b> di un animale dal suo effetto <b>sociale</b>: la parte delle prestazioni dei suoi vicini che risale ai suoi stessi geni.", "about.p2": "La mia tesi applica questa idea a popolazioni suine commerciali: tempo di alimentazione e competizione per lo spazio alla mangiatoia registrati da mangiatoie automatiche, caratteri materni in scrofe gestanti allevate in gruppo, e una ricerca genomica delle regioni che determinano entrambi, in collaborazione con <b>PIC</b> e <b>Topigs Norsvin</b>.", "about.p3": "Sono cresciuta a Tegucigalpa, in Honduras, e mi sono formata come agronoma alla <b>Zamorano University</b> secondo la sua filosofia «Imparare facendo». Dopo aver diretto il <b>Sistema Nazionale di Tracciabilità Zootecnica</b> dell’Honduras presso il SENASA, sono arrivata all’Università della Florida per un master in genetica animale con la Dr.ssa Raluca Mateescu.", "about.p4": "Lungo il percorso ho fatto da mentore a studenti internazionali attraverso la rete di ex allievi di Zamorano e curo un piccolo Substack su scienza e scrittura.", "edu.h": "Formazione", "collab.h": "Collaboratori", "degree1": "Dottorato, Miglioramento Genetico Animale", "degree2": "Master, Scienze Animali", "degree3": "Master, Project Management", "degree4": "Ing., Agraria", "edu1note": " · prev. 2026 · rel. J.P. Steibel", "edu2note": " · rel. R. Mateescu", "edu3note": ", Honduras · pianificazione e realizzazione di progetti di ricerca", "edu4note": " · Imparare facendo · panamericana, +80 anni", "collab1note": "Miglioramento genetico — suini", "collab2note": "Dati di selezione commerciale", "research.eyebrow": "Tesi di dottorato", "research.h2": "Tre modi di porre la stessa domanda.", "proj1.h3": "Effetti dell’animale che segue sull’occupazione della mangiatoia nei suini all’ingrasso", "proj1.p": "Con i dati delle mangiatoie automatiche, modello come il suino che mangia subito prima di te — quello che «segui» — lasci un’impronta genetica sul tuo tempo di alimentazione e sulla competizione per lo spazio alla mangiatoia.", "proj2.h3": "Effetti genetici sociali sui caratteri materni in scrofe gestanti allevate in gruppo", "proj2.p": "L’allevamento in gruppo trasforma la gestazione delle scrofe. Stimo le componenti genetiche diretta e sociale dei caratteri materni, per capire se una selezione che ignora le compagne di box lasci benessere e produttività inutilizzati.", "proj3.h3": "GWAS a passo singolo per gli effetti genetici diretti e sociali", "proj3.p": "Un GWAS a passo singolo proposto per mappare contemporaneamente le regioni genomiche dietro le componenti diretta e sociale. <span class=\"status\">In corso.</span>", "earlier.eyebrow": "Ricerca di master · Università della Florida", "earlier.h3": "Composizione razziale e GWAS per la tolleranza al calore nei bovini Angus-Brahman", "earlier.p": "Prima dei suini, ho lavorato sulla termotolleranza dei bovini da carne con la Dr.ssa Raluca Mateescu, mappando come la composizione razziale e la genetica modellino le proprietà della pelle e dell’epidermide che aiutano i bovini a sopportare lo stress da calore.", "earlier.link": "Leggi la tesi →", "watch.eyebrow": "Comunicazione della scienza", "watch.h2": "La ricerca, in circa un minuto.", "watch.p": "Uno sguardo breve alla mia ricerca — gli effetti genetici sociali — spiegato per chiunque, non solo per specialisti di genetica quantitativa. Spiegare il lavoro con chiarezza fa parte di come penso debba essere fatto.", "watch.link": "Guarda su YouTube →", "tools.eyebrow": "Strumenti", "tools.h2": "Con cosa è costruito il lavoro.", "tools.methods": "Modelli e metodi", "tools.software": "Software", "tools.domains": "Ambiti", "tag.sge": "Effetti genetici sociali", "tag.mixed": "Modelli misti", "tag.varcomp": "Componenti di varianza", "tag.gencorr": "Correlazioni genetiche", "tag.lrt": "Test del rapporto di verosimiglianza", "tag.grm": "Costruzione della GRM", "tag.swine": "Genetica suina", "tag.beef": "Genetica dei bovini da carne", "tag.precision": "Dati di zootecnia di precisione", "tag.welfare": "Benessere animale", "tag.bpd": "Progettazione di programmi di selezione", "tag.trace": "Tracciabilità zootecnica", "svc.eyebrow": "Oltre il modello", "svc.h2": "Revisionare, presentare, scrivere.", "svc1.k": "Revisione tra pari", "svc1.p": "Revisora per la rivista, su temi che vanno dai ritmi di consumo alimentare alla metodologia della genetica quantitativa.", "svc2.k": "Congressi", "svc2.p": "Relatrice al NSIF. Sarò al WCGALP 2026: se ci sei, connettiamoci.", "svc3.k": "Scrittura scientifica", "svc3.p": "Un Substack dove l’abitudine del taccuino incontra la vita di ricerca.", "svc3.arrow": "Leggi →", "svc4.k": "Percorso", "svc4.p": "Ex direttrice del Sistema Nazionale di Tracciabilità Zootecnica: una genetica radicata nelle reali operazioni di allevamento.", "svc4.arrow": "Visita →", "contact.eyebrow": "Contatti", "contact.h2": "Aperta a collaborazioni, domande e buoni dati.", "contact.p": "Ti occupi di effetti sociali, progettazione di programmi di selezione o dati di zootecnia di precisione? Parliamone.", "contact.email": "Email", "footer": "Ames, Iowa · <b>Miglioramento Genetico Animale</b>"}};
+  const T = {"es": {"nav.profile": "Sobre mí", "nav.research": "Investigación", "nav.watch": "Video", "nav.writing": "Escritura", "nav.contact": "Contacto", "hero.eyebrow": "Genética cuantitativa · Iowa State University", "hero.badge": "<span class=\"pulse\"></span>Doctorado defendido en octubre de 2026", "hero.h1": "La genética de <em>convivir</em>.", "hero.standfirst": "Soy <b>Andrea Núñez Andrade</b>, ingeniera agrónoma de Honduras y genetista cuantitativa. Estudio los <b>efectos genéticos sociales</b>: cómo los genes de un animal afectan los caracteres de los animales con los que vive.", "herolink.research": "<span class=\"dot\"></span>Investigación", "herolink.contact": "<span class=\"dot\"></span>Contacto", "fig1l": "Registros de comedero modelados en un estudio", "fig2l": "Artículos arbitrados y 3 manuscritos listos para enviar", "fig3l": "Técnicos coordinados en 18 departamentos de Honduras", "about.eyebrow": "Sobre mí", "about.h2": "De Tegucigalpa a Ames.", "about.p4": "En el camino he acompañado a estudiantes internacionales a través de la red de exalumnos de Zamorano y mantengo un pequeño Substack sobre ciencia y escritura.", "edu.h": "Formación", "collab.h": "Colaboradores", "degree1": "Doctorado, Mejora Genética Animal", "degree2": "Maestría, Ciencias Animales", "degree3": "Maestría, Gestión de Proyectos", "degree4": "Ing., Agronomía", "edu1note": " · defendido oct. 2026 · dir. J.P. Steibel", "edu2note": " · dir. R. Mateescu", "edu3note": ", Honduras · planificación y ejecución de proyectos de investigación", "edu4note": " · Aprender Haciendo · Panamericana, +80 años", "collab1note": "Mejora genética porcina", "collab2note": "Datos de mejora comercial", "research.eyebrow": "Tesis doctoral", "research.h2": "Tres formas de hacer la misma pregunta.", "proj1.h3": "Efectos genéticos sociales sobre la duración de las visitas al comedero en cerdos de engorde", "proj1.p": "Cuando un cerdo sale del comedero, a menudo otro entra poco después. Uso registros de comederos automáticos para estimar cuánto explican los genes de ese siguiente cerdo, el seguidor, la duración de la visita del primero.", "proj2.h3": "Efectos genéticos sociales sobre los caracteres maternos en cerdas gestantes alojadas en grupo", "proj2.p": "Las cerdas gestantes alojadas en grupo comparten corral. Estimo cuánta de la variación en sus caracteres maternos proviene de los genes de cada cerda y cuánta de los genes de sus compañeras de grupo.", "proj3.h3": "Análisis de asociación genómica de efectos genéticos directos y sociales", "proj3.p": "El método es el aporte principal: evalúa si la asociación social en un marcador genético se mantiene después de tener en cuenta el efecto directo en ese mismo marcador.", "earlier.eyebrow": "Investigación de maestría · Universidad de Florida", "earlier.h3": "Composición racial y GWAS para la tolerancia al calor en bovinos Angus-Brahman", "earlier.p": "Antes de los cerdos, trabajé en la termotolerancia de bovinos de carne con la Dra. Raluca Mateescu, mapeando cómo la composición racial y la genética moldean las propiedades de la piel y la epidermis que ayudan al ganado a soportar el estrés por calor.", "earlier.link": "Leer la tesis →", "watch.eyebrow": "Divulgación científica", "watch.h2": "La investigación, en cerca de un minuto.", "watch.p": "Una mirada breve a mi investigación, los efectos genéticos sociales, explicada para cualquiera, no solo para especialistas en genética cuantitativa. Explicar el trabajo con claridad es parte de cómo creo que debe hacerse.", "watch.link": "Ver en YouTube →", "tools.methods": "Modelos y métodos", "tools.software": "Software", "tools.domains": "Áreas", "tag.sge": "Efectos genéticos sociales", "tag.mixed": "Modelos mixtos", "tag.varcomp": "Componentes de varianza", "tag.gencorr": "Correlaciones genéticas", "tag.lrt": "Pruebas de razón de verosimilitud", "tag.grm": "Construcción de GRM", "tag.swine": "Genética porcina", "tag.beef": "Genética de bovinos de carne", "tag.precision": "Datos de ganadería de precisión", "tag.welfare": "Bienestar animal", "tag.bpd": "Diseño de programas de mejora", "tag.trace": "Trazabilidad pecuaria", "svc.eyebrow": "Más allá del modelo", "svc.h2": "Revisar, presentar, escribir.", "svc1.k": "Revisión por pares", "svc1.p": "Revisora de la revista, en temas que van desde los ritmos de consumo de alimento hasta la metodología de la genética cuantitativa.", "svc2.k": "Congresos", "svc2.p": "Ponente en el NSIF. En el WCGALP 2026 participé en el concurso de video «Communicate Your Science in Three Minutes».", "svc3.k": "Escritura científica", "svc3.p": "Un Substack donde el hábito del cuaderno se encuentra con la vida investigadora.", "svc3.arrow": "Leer →", "svc4.k": "Trayectoria", "svc4.p": "Exdirectora del Sistema Nacional de Trazabilidad Pecuaria: genética con los pies en las operaciones ganaderas reales.", "svc4.arrow": "Visitar →", "contact.eyebrow": "Contacto", "contact.h2": "¿Contratas en genética animal? Hablemos.", "contact.p": "Busco un posdoctorado o un puesto en la industria. También son bienvenidas las preguntas y colaboraciones.", "footer": "Gainesville, Florida · <b>Mejora Genética Animal</b>", "nav.skills": "Qué aporto", "nav.pubs": "Publicaciones", "path1": "Donde crecí.", "path2": "Me formé como ingeniera agrónoma. El lema es «Aprender Haciendo».", "path3": "Dirigí el Sistema Nacional de Trazabilidad Pecuaria, coordinando a unos 20 técnicos en 18 departamentos.", "path4": "Maestría con la Dra. Raluca Mateescu, sobre tolerancia al calor en bovinos Angus-Brahman.", "path5": "Doctorado con el Dr. Juan Pedro Steibel, sobre efectos genéticos sociales en cerdos comerciales. Defendido en octubre de 2026.", "path6h": "Próxima parada: ¿tu equipo?", "path6": "Busco un posdoctorado o un puesto en la industria en genética animal.", "skills.eyebrow": "Qué aporto", "skills.h2": "Lo que puedo hacer por un equipo.", "sk1h": "Construir modelos y verificarlos", "sk1p": "Modelos mixtos, predicción genómica y GWAS en ASReml, R y BLUPF90, en cerdos y bovinos de carne.", "sk2h": "Trabajar con grandes datos de granja", "sk2p": "Registros de comederos automáticos, de cerdas y genotipos, desde los archivos crudos hasta los resultados.", "sk3h": "Dirigir un programa", "sk3p": "Dirigí un programa nacional de trazabilidad con unos 20 técnicos y tengo una maestría en Gestión de Proyectos.", "sk4h": "Explicarlo con claridad", "sk4p": "Asistente principal de docencia en genética animal en Iowa State y asistente de docencia en Florida. También explico mi investigación en un video de un minuto.", "pubs.eyebrow": "Publicaciones", "pubs.h2": "Artículos y resúmenes.", "pubs.j": "Artículos de revista", "pubs.a": "Resúmenes de congreso", "work.t": "Busco trabajo", "work.p": "Posdoctorado o industria, en genética animal.", "work.a": "Hablemos", "cv": "Descargar CV", "aw.h": "Premios", "aw1": "Primer lugar, concurso de pósteres AGEAP USA, 2022", "aw2": "Becas de viaje a la conferencia NSIF, 2023 y 2024", "lg.h": "Idiomas", "lg1": "Español (nativo), inglés (fluido)"}, "pt": {"nav.profile": "Sobre mim", "nav.research": "Pesquisa", "nav.watch": "Vídeo", "nav.writing": "Escrita", "nav.contact": "Contato", "hero.eyebrow": "Genética quantitativa · Iowa State University", "hero.badge": "<span class=\"pulse\"></span>Doutorado defendido em outubro de 2026", "hero.h1": "A genética de <em>conviver</em>.", "hero.standfirst": "Sou <b>Andrea Núñez Andrade</b>, engenheira agrônoma de Honduras e geneticista quantitativa. Estudo os <b>efeitos genéticos sociais</b>: como os genes de um animal afetam as características dos animais com quem ele vive.", "herolink.research": "<span class=\"dot\"></span>Pesquisa", "herolink.contact": "<span class=\"dot\"></span>Contato", "fig1l": "Registros de comedouro modelados em um estudo", "fig2l": "Artigos revisados por pares e 3 manuscritos prontos para submissão", "fig3l": "Técnicos coordenados em 18 departamentos de Honduras", "about.eyebrow": "Sobre mim", "about.h2": "De Tegucigalpa a Ames.", "about.p4": "Ao longo do caminho, orientei estudantes internacionais pela rede de ex-alunos da Zamorano e mantenho um pequeno Substack sobre ciência e escrita.", "edu.h": "Formação", "collab.h": "Colaboradores", "degree1": "Doutorado, Melhoramento Genético Animal", "degree2": "Mestrado, Ciências Animais", "degree3": "Mestrado, Gestão de Projetos", "degree4": "Eng., Agronomia", "edu1note": " · defendido out. 2026 · orient. J.P. Steibel", "edu2note": " · orient. R. Mateescu", "edu3note": ", Honduras · planejamento e execução de projetos de pesquisa", "edu4note": " · Aprender Fazendo · Pan-americana, +80 anos", "collab1note": "Melhoramento genético de suínos", "collab2note": "Dados de melhoramento comercial", "research.eyebrow": "Tese de doutorado", "research.h2": "Três formas de fazer a mesma pergunta.", "proj1.h3": "Efeitos genéticos sociais sobre a duração das visitas ao comedouro em suínos de terminação", "proj1.p": "Quando um suíno sai do comedouro, muitas vezes outro entra logo depois. Uso registros de comedouros automáticos para estimar quanto os genes desse próximo suíno, o seguidor, explicam a duração da visita do primeiro.", "proj2.h3": "Efeitos genéticos sociais sobre características maternais em matrizes gestantes alojadas em grupo", "proj2.p": "As matrizes gestantes alojadas em grupo compartilham a baia. Estimo quanto da variação em suas características maternais vem dos genes de cada matriz e quanto vem dos genes de suas companheiras de grupo.", "proj3.h3": "Análise de associação genômica de efeitos genéticos diretos e sociais", "proj3.p": "O método é a principal contribuição: testa se a associação social em um marcador genético permanece depois de considerar o efeito direto nesse mesmo marcador.", "earlier.eyebrow": "Pesquisa de mestrado · Universidade da Flórida", "earlier.h3": "Composição racial e GWAS para tolerância ao calor em bovinos Angus-Brahman", "earlier.p": "Antes dos suínos, trabalhei com termotolerância de bovinos de corte com a Dra. Raluca Mateescu, mapeando como a composição racial e a genética moldam as propriedades da pele e da epiderme que ajudam o gado a suportar o estresse por calor.", "earlier.link": "Ler a tese →", "watch.eyebrow": "Divulgação científica", "watch.h2": "A pesquisa, em cerca de um minuto.", "watch.p": "Um panorama breve da minha pesquisa, os efeitos genéticos sociais, explicado para qualquer pessoa, não apenas para especialistas em genética quantitativa. Explicar o trabalho com clareza faz parte de como acredito que deva ser feito.", "watch.link": "Assistir no YouTube →", "tools.methods": "Modelos e métodos", "tools.software": "Software", "tools.domains": "Áreas", "tag.sge": "Efeitos genéticos sociais", "tag.mixed": "Modelos mistos", "tag.varcomp": "Componentes de variância", "tag.gencorr": "Correlações genéticas", "tag.lrt": "Testes de razão de verossimilhança", "tag.grm": "Construção de GRM", "tag.swine": "Genética suína", "tag.beef": "Genética de bovinos de corte", "tag.precision": "Dados de pecuária de precisão", "tag.welfare": "Bem-estar animal", "tag.bpd": "Desenho de programas de melhoramento", "tag.trace": "Rastreabilidade pecuária", "svc.eyebrow": "Além do modelo", "svc.h2": "Revisar, apresentar, escrever.", "svc1.k": "Revisão por pares", "svc1.p": "Revisora da revista, em temas que vão dos ritmos de consumo de ração à metodologia da genética quantitativa.", "svc2.k": "Congressos", "svc2.p": "Palestrante no NSIF. No WCGALP 2026, participei do concurso de vídeo «Communicate Your Science in Three Minutes».", "svc3.k": "Escrita científica", "svc3.p": "Um Substack onde o hábito do caderno encontra a vida de pesquisa.", "svc3.arrow": "Ler →", "svc4.k": "Trajetória", "svc4.p": "Ex-diretora do Sistema Nacional de Rastreabilidade Pecuária: genética com os pés nas operações reais de rebanho.", "svc4.arrow": "Visitar →", "contact.eyebrow": "Contato", "contact.h2": "Contratando em genética animal? Vamos conversar.", "contact.p": "Procuro um pós-doutorado ou uma vaga na indústria. Perguntas e colaborações também são bem-vindas.", "footer": "Gainesville, Flórida · <b>Melhoramento Genético Animal</b>", "nav.skills": "O que ofereço", "nav.pubs": "Publicações", "path1": "Onde cresci.", "path2": "Formei-me engenheira agrônoma. O lema é «Aprender Fazendo».", "path3": "Dirigi o Sistema Nacional de Rastreabilidade Pecuária, coordenando cerca de 20 técnicos em 18 departamentos.", "path4": "Mestrado com a Dra. Raluca Mateescu, sobre tolerância ao calor em bovinos Angus-Brahman.", "path5": "Doutorado com o Dr. Juan Pedro Steibel, sobre efeitos genéticos sociais em suínos comerciais. Defendido em outubro de 2026.", "path6h": "Próxima parada: a sua equipe?", "path6": "Procuro um pós-doutorado ou uma vaga na indústria em genética animal.", "skills.eyebrow": "O que ofereço", "skills.h2": "O que posso fazer por uma equipe.", "sk1h": "Construir modelos e verificá-los", "sk1p": "Modelos mistos, predição genômica e GWAS em ASReml, R e BLUPF90, em suínos e bovinos de corte.", "sk2h": "Trabalhar com grandes dados de granja", "sk2p": "Registros de comedouros automáticos, de matrizes e genótipos, dos arquivos brutos aos resultados.", "sk3h": "Dirigir um programa", "sk3p": "Dirigi um programa nacional de rastreabilidade com cerca de 20 técnicos e tenho mestrado em Gestão de Projetos.", "sk4h": "Explicar com clareza", "sk4p": "Assistente principal de ensino em genética animal na Iowa State e assistente de ensino na Flórida. Também explico minha pesquisa em um vídeo de um minuto.", "pubs.eyebrow": "Publicações", "pubs.h2": "Artigos e resumos.", "pubs.j": "Artigos em periódicos", "pubs.a": "Resumos de congresso", "work.t": "Aberta a oportunidades", "work.p": "Pós-doutorado ou indústria, em genética animal.", "work.a": "Vamos conversar", "cv": "Baixar CV", "aw.h": "Prêmios", "aw1": "Primeiro lugar, concurso de pôsteres AGEAP USA, 2022", "aw2": "Auxílios de viagem para a conferência NSIF, 2023 e 2024", "lg.h": "Idiomas", "lg1": "Espanhol (nativo), inglês (fluente)"}, "fr": {"nav.profile": "À propos", "nav.research": "Recherche", "nav.watch": "Vidéo", "nav.writing": "Écriture", "nav.contact": "Contact", "hero.eyebrow": "Génétique quantitative · Iowa State University", "hero.badge": "<span class=\"pulse\"></span>Thèse soutenue en octobre 2026", "hero.h1": "La génétique de <em>vivre ensemble</em>.", "hero.standfirst": "Je suis <b>Andrea Núñez Andrade</b>, ingénieure agronome du Honduras et généticienne quantitative. J’étudie les <b>effets génétiques sociaux</b> : comment les gènes d’un animal influencent les caractères des animaux avec lesquels il vit.", "herolink.research": "<span class=\"dot\"></span>Recherche", "herolink.contact": "<span class=\"dot\"></span>Contact", "fig1l": "Enregistrements de nourrisseur modélisés dans une étude", "fig2l": "Articles évalués par les pairs et 3 manuscrits prêts à soumettre", "fig3l": "Techniciens coordonnés dans 18 départements du Honduras", "about.eyebrow": "À propos de moi", "about.h2": "De Tegucigalpa à Ames.", "about.p4": "En chemin, j’ai accompagné des étudiants internationaux via le réseau des anciens de Zamorano et je tiens un petit Substack sur la science et l’écriture.", "edu.h": "Formation", "collab.h": "Collaborateurs", "degree1": "Doctorat, Génétique et amélioration animale", "degree2": "Master, Sciences animales", "degree3": "Master, Gestion de projet", "degree4": "Ing., Agronomie", "edu1note": " · soutenu oct. 2026 · dir. J.P. Steibel", "edu2note": " · dir. R. Mateescu", "edu3note": ", Honduras · planification et conduite de projets de recherche", "edu4note": " · Apprendre en faisant · panaméricaine, +80 ans", "collab1note": "Amélioration génétique porcine", "collab2note": "Données d’amélioration commerciale", "research.eyebrow": "Thèse de doctorat", "research.h2": "Trois façons de poser la même question.", "proj1.h3": "Effets génétiques sociaux sur la durée des visites au nourrisseur chez les porcs à l’engraissement", "proj1.p": "Quand un porc quitte le nourrisseur, un autre y entre souvent peu après. J’utilise les données de nourrisseurs automatiques pour estimer dans quelle mesure les gènes de ce porc suivant, le suiveur, expliquent la durée de la visite du premier.", "proj2.h3": "Effets génétiques sociaux sur les caractères maternels chez les truies gestantes logées en groupe", "proj2.p": "Les truies gestantes logées en groupe partagent une case. J’estime quelle part de la variation de leurs caractères maternels vient des gènes de chaque truie et quelle part vient des gènes de ses congénères.", "proj3.h3": "Analyse d’association pangénomique des effets génétiques directs et sociaux", "proj3.p": "La méthode est la contribution principale : elle teste si l’association sociale à un marqueur génétique persiste après prise en compte de l’effet direct à ce même marqueur.", "earlier.eyebrow": "Recherche de master · Université de Floride", "earlier.h3": "Composition raciale et GWAS pour la tolérance à la chaleur chez les bovins Angus-Brahman", "earlier.p": "Avant les porcs, j’ai travaillé sur la thermotolérance des bovins à viande avec la Dre Raluca Mateescu, en cartographiant comment la composition raciale et la génétique façonnent les propriétés de la peau et de l’épiderme qui aident le bétail à supporter le stress thermique.", "earlier.link": "Lire la thèse →", "watch.eyebrow": "Communication scientifique", "watch.h2": "La recherche, en une minute environ.", "watch.p": "Un aperçu bref de mes recherches, les effets génétiques sociaux, expliqué pour tout le monde, pas seulement pour les spécialistes de génétique quantitative. Expliquer clairement le travail fait partie de la manière dont je pense qu’il faut le faire.", "watch.link": "Voir sur YouTube →", "tools.methods": "Modèles et méthodes", "tools.software": "Logiciels", "tools.domains": "Domaines", "tag.sge": "Effets génétiques sociaux", "tag.mixed": "Modèles mixtes", "tag.varcomp": "Composantes de variance", "tag.gencorr": "Corrélations génétiques", "tag.lrt": "Tests du rapport de vraisemblance", "tag.grm": "Construction de la GRM", "tag.swine": "Génétique porcine", "tag.beef": "Génétique des bovins à viande", "tag.precision": "Données d’élevage de précision", "tag.welfare": "Bien-être animal", "tag.bpd": "Conception de programmes de sélection", "tag.trace": "Traçabilité de l’élevage", "svc.eyebrow": "Au-delà du modèle", "svc.h2": "Évaluer, présenter, écrire.", "svc1.k": "Évaluation par les pairs", "svc1.p": "Relectrice pour la revue, sur des sujets allant des rythmes de consommation alimentaire à la méthodologie de génétique quantitative.", "svc2.k": "Congrès", "svc2.p": "Intervenante au NSIF. Au WCGALP 2026, j’ai participé au concours vidéo « Communicate Your Science in Three Minutes ».", "svc3.k": "Écriture scientifique", "svc3.p": "Un Substack où l’habitude du carnet rencontre la vie de recherche.", "svc3.arrow": "Lire →", "svc4.k": "Parcours", "svc4.p": "Ancienne directrice du Système national de traçabilité de l’élevage : une génétique ancrée dans les opérations réelles des troupeaux.", "svc4.arrow": "Visiter →", "contact.eyebrow": "Contact", "contact.h2": "Vous recrutez en génétique animale ? Discutons.", "contact.p": "Je cherche un postdoc ou un poste dans l’industrie. Questions et collaborations sont aussi les bienvenues.", "footer": "Gainesville, Floride · <b>Génétique et amélioration animale</b>", "nav.skills": "Mes atouts", "nav.pubs": "Publications", "path1": "Là où j’ai grandi.", "path2": "Formation d’ingénieure agronome. La devise : « Apprendre en faisant ».", "path3": "J’ai dirigé le Système national de traçabilité de l’élevage et coordonné environ 20 techniciens dans 18 départements.", "path4": "Master avec la Dre Raluca Mateescu, sur la tolérance à la chaleur des bovins Angus-Brahman.", "path5": "Doctorat avec le Dr Juan Pedro Steibel, sur les effets génétiques sociaux chez les porcs commerciaux. Soutenu en octobre 2026.", "path6h": "Prochaine étape : votre équipe ?", "path6": "Je cherche un postdoc ou un poste dans l’industrie en génétique animale.", "skills.eyebrow": "Mes atouts", "skills.h2": "Ce que je peux faire pour une équipe.", "sk1h": "Construire des modèles et les vérifier", "sk1p": "Modèles mixtes, prédiction génomique et GWAS avec ASReml, R et BLUPF90, chez le porc et le bovin à viande.", "sk2h": "Travailler avec de grandes données d’élevage", "sk2p": "Données de nourrisseurs automatiques, de truies et génotypes, des fichiers bruts aux résultats.", "sk3h": "Diriger un programme", "sk3p": "J’ai dirigé un programme national de traçabilité avec environ 20 techniciens et je suis titulaire d’un master en gestion de projet.", "sk4h": "L’expliquer clairement", "sk4p": "Assistante d’enseignement principale en génétique animale à Iowa State et assistante d’enseignement en Floride. J’explique aussi ma recherche dans une vidéo d’une minute.", "pubs.eyebrow": "Publications", "pubs.h2": "Articles et résumés.", "pubs.j": "Articles de revue", "pubs.a": "Résumés de congrès", "work.t": "En recherche de poste", "work.p": "Postdoc ou industrie, en génétique animale.", "work.a": "Discutons", "cv": "Télécharger le CV", "aw.h": "Prix", "aw1": "Premier prix, concours de posters AGEAP USA, 2022", "aw2": "Bourses de voyage pour la conférence NSIF, 2023 et 2024", "lg.h": "Langues", "lg1": "Espagnol (langue maternelle), anglais (courant)"}, "it": {"nav.profile": "Chi sono", "nav.research": "Ricerca", "nav.watch": "Video", "nav.writing": "Scrittura", "nav.contact": "Contatti", "hero.eyebrow": "Genetica quantitativa · Iowa State University", "hero.badge": "<span class=\"pulse\"></span>Dottorato discusso a ottobre 2026", "hero.h1": "La genetica del <em>vivere insieme</em>.", "hero.standfirst": "Sono <b>Andrea Núñez Andrade</b>, agronoma dell’Honduras e genetista quantitativa. Studio gli <b>effetti genetici sociali</b>: come i geni di un animale influenzano i caratteri degli animali con cui vive.", "herolink.research": "<span class=\"dot\"></span>Ricerca", "herolink.contact": "<span class=\"dot\"></span>Contatti", "fig1l": "Registrazioni di mangiatoia modellate in uno studio", "fig2l": "Articoli con revisione tra pari e 3 manoscritti pronti per l’invio", "fig3l": "Tecnici coordinati in 18 dipartimenti dell’Honduras", "about.eyebrow": "Chi sono", "about.h2": "Da Tegucigalpa ad Ames.", "about.p4": "Lungo il percorso ho fatto da mentore a studenti internazionali attraverso la rete di ex allievi di Zamorano e curo un piccolo Substack su scienza e scrittura.", "edu.h": "Formazione", "collab.h": "Collaboratori", "degree1": "Dottorato, Miglioramento Genetico Animale", "degree2": "Master, Scienze Animali", "degree3": "Master, Project Management", "degree4": "Ing., Agraria", "edu1note": " · discusso ott. 2026 · rel. J.P. Steibel", "edu2note": " · rel. R. Mateescu", "edu3note": ", Honduras · pianificazione e realizzazione di progetti di ricerca", "edu4note": " · Imparare facendo · panamericana, +80 anni", "collab1note": "Miglioramento genetico dei suini", "collab2note": "Dati di selezione commerciale", "research.eyebrow": "Tesi di dottorato", "research.h2": "Tre modi di porre la stessa domanda.", "proj1.h3": "Effetti genetici sociali sulla durata delle visite alla mangiatoia nei suini all’ingrasso", "proj1.p": "Quando un suino lascia la mangiatoia, spesso un altro entra poco dopo. Uso i dati delle mangiatoie automatiche per stimare quanto i geni di quel suino successivo, il follower, spieghino la durata della visita del primo.", "proj2.h3": "Effetti genetici sociali sui caratteri materni in scrofe gestanti allevate in gruppo", "proj2.p": "Le scrofe gestanti allevate in gruppo condividono il box. Stimo quanta della variazione nei loro caratteri materni viene dai geni di ciascuna scrofa e quanta dai geni delle compagne di gruppo.", "proj3.h3": "Analisi di associazione genomica degli effetti genetici diretti e sociali", "proj3.p": "Il metodo è il contributo principale: verifica se l’associazione sociale a un marcatore genetico rimane dopo aver tenuto conto dell’effetto diretto allo stesso marcatore.", "earlier.eyebrow": "Ricerca di master · Università della Florida", "earlier.h3": "Composizione razziale e GWAS per la tolleranza al calore nei bovini Angus-Brahman", "earlier.p": "Prima dei suini, ho lavorato sulla termotolleranza dei bovini da carne con la Dr.ssa Raluca Mateescu, mappando come la composizione razziale e la genetica modellino le proprietà della pelle e dell’epidermide che aiutano i bovini a sopportare lo stress da calore.", "earlier.link": "Leggi la tesi →", "watch.eyebrow": "Comunicazione della scienza", "watch.h2": "La ricerca, in circa un minuto.", "watch.p": "Uno sguardo breve alla mia ricerca, gli effetti genetici sociali, spiegato per chiunque, non solo per specialisti di genetica quantitativa. Spiegare il lavoro con chiarezza fa parte di come penso debba essere fatto.", "watch.link": "Guarda su YouTube →", "tools.methods": "Modelli e metodi", "tools.software": "Software", "tools.domains": "Ambiti", "tag.sge": "Effetti genetici sociali", "tag.mixed": "Modelli misti", "tag.varcomp": "Componenti di varianza", "tag.gencorr": "Correlazioni genetiche", "tag.lrt": "Test del rapporto di verosimiglianza", "tag.grm": "Costruzione della GRM", "tag.swine": "Genetica suina", "tag.beef": "Genetica dei bovini da carne", "tag.precision": "Dati di zootecnia di precisione", "tag.welfare": "Benessere animale", "tag.bpd": "Progettazione di programmi di selezione", "tag.trace": "Tracciabilità zootecnica", "svc.eyebrow": "Oltre il modello", "svc.h2": "Revisionare, presentare, scrivere.", "svc1.k": "Revisione tra pari", "svc1.p": "Revisora per la rivista, su temi che vanno dai ritmi di consumo alimentare alla metodologia della genetica quantitativa.", "svc2.k": "Congressi", "svc2.p": "Relatrice al NSIF. Al WCGALP 2026 ho partecipato al concorso video «Communicate Your Science in Three Minutes».", "svc3.k": "Scrittura scientifica", "svc3.p": "Un Substack dove l’abitudine del taccuino incontra la vita di ricerca.", "svc3.arrow": "Leggi →", "svc4.k": "Percorso", "svc4.p": "Ex direttrice del Sistema Nazionale di Tracciabilità Zootecnica: una genetica radicata nelle reali operazioni di allevamento.", "svc4.arrow": "Visita →", "contact.eyebrow": "Contatti", "contact.h2": "Cerchi personale in genetica animale? Parliamone.", "contact.p": "Cerco un postdoc o un ruolo nell’industria. Anche domande e collaborazioni sono benvenute.", "footer": "Gainesville, Florida · <b>Miglioramento Genetico Animale</b>", "nav.skills": "Cosa offro", "nav.pubs": "Pubblicazioni", "path1": "Dove sono cresciuta.", "path2": "Formazione da agronoma. Il motto è «Imparare facendo».", "path3": "Ho diretto il Sistema Nazionale di Tracciabilità Zootecnica, coordinando circa 20 tecnici in 18 dipartimenti.", "path4": "Master con la Dr.ssa Raluca Mateescu, sulla tolleranza al calore nei bovini Angus-Brahman.", "path5": "Dottorato con il Dr. Juan Pedro Steibel, sugli effetti genetici sociali nei suini commerciali. Discusso a ottobre 2026.", "path6h": "Prossima tappa: il tuo team?", "path6": "Cerco un postdoc o un ruolo nell’industria in genetica animale.", "skills.eyebrow": "Cosa offro", "skills.h2": "Cosa posso fare per un team.", "sk1h": "Costruire modelli e verificarli", "sk1p": "Modelli misti, predizione genomica e GWAS con ASReml, R e BLUPF90, in suini e bovini da carne.", "sk2h": "Lavorare con grandi dati di allevamento", "sk2p": "Dati di mangiatoie automatiche, di scrofe e genotipi, dai file grezzi ai risultati.", "sk3h": "Dirigere un programma", "sk3p": "Ho diretto un programma nazionale di tracciabilità con circa 20 tecnici e ho un master in Project Management.", "sk4h": "Spiegarlo con chiarezza", "sk4p": "Assistente principale alla didattica in genetica animale a Iowa State e assistente alla didattica in Florida. Spiego anche la mia ricerca in un video di un minuto.", "pubs.eyebrow": "Pubblicazioni", "pubs.h2": "Articoli e abstract.", "pubs.j": "Articoli su rivista", "pubs.a": "Abstract di congresso", "work.t": "Cerco lavoro", "work.p": "Postdoc o industria, in genetica animale.", "work.a": "Parliamone", "cv": "Scarica il CV", "aw.h": "Premi", "aw1": "Primo posto, concorso poster AGEAP USA, 2022", "aw2": "Borse di viaggio per la conferenza NSIF, 2023 e 2024", "lg.h": "Lingue", "lg1": "Spagnolo (madrelingua), inglese (fluente)"}};
   const nodes = document.querySelectorAll('[data-i18n]');
   const EN = {};
   nodes.forEach(n => EN[n.getAttribute('data-i18n')] = n.innerHTML);
@@ -807,13 +938,25 @@
       const k = n.getAttribute('data-i18n');
       n.innerHTML = (lang === 'en') ? EN[k] : ((T[lang] && T[lang][k] != null) ? T[lang][k] : EN[k]);
     });
-    document.querySelectorAll('.langbtn').forEach(b => b.classList.toggle('on', b.dataset.lang === lang));
+    document.querySelectorAll('.langbtn').forEach(b => { b.classList.toggle('on', b.dataset.lang === lang); b.setAttribute('aria-pressed', b.dataset.lang === lang); });
     try { localStorage.setItem('site-lang', lang); } catch(e){}
   }
   window.__setLang = setLang;
   let saved = 'en';
   try { saved = localStorage.getItem('site-lang') || 'en'; } catch(e){}
   setLang(saved);
+})();
+
+/* ---------- open-to-work card ---------- */
+(function(){
+  var w=document.getElementById('work'), c=document.getElementById('contact');
+  try{ if(sessionStorage.getItem('work-closed')) w.hidden=true; }catch(e){}
+  document.getElementById('workClose').addEventListener('click',function(){
+    w.hidden=true; try{ sessionStorage.setItem('work-closed','1'); }catch(e){}
+  });
+  if('IntersectionObserver' in window) new IntersectionObserver(function(es){
+    es.forEach(function(x){ w.classList.toggle('away', x.isIntersecting); });
+  },{threshold:.15}).observe(c);
 })();
 
 /* ---------- theme toggle ---------- */

@@ -1,2 +1,4 @@
 # its.me.andreanicole
-Quantitative geneticist in training at Iowa State University. I model how animals shape each other's growth, behavior, and welfare.
+Personal website of Andrea Núñez Andrade, quantitative geneticist in animal breeding.
+
+Live at https://andy0788.github.io/its.me.andreanicole/
